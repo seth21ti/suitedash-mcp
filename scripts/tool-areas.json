@@ -1,28 +1,35 @@
 {
   "comment": "Groups tools into areas for TOOLS.md. names pins one tool to an area; otherwise the first entry in areas whose pattern matches the tool name wins, so that list is in matching order. A tool nothing matches goes under Other. display is the order the areas appear in TOOLS.md.",
-  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Expenses", "Documents and signatures", "Support", "Marketing", "Checklists and flows", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Messaging", "Branding"],
+  "display": ["CRM", "Deals", "Projects and tasks", "Team and Client Talk", "Time tracking", "Appointments and reminders", "Invoicing and payments", "Expenses", "Documents and signatures", "Forms and setup", "Support", "Reputation and reviews", "Marketing", "Checklists and flows", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Messaging", "Branding"],
   "names": {
     "apply_auto_template": "CRM",
+    "erase_history_words": "Team and Client Talk",
     "link_text_number_to_contact": "Messaging",
-    "remove_branding_template": "Branding"
+    "remove_branding_template": "Branding",
+    "request_client_approval": "Team and Client Talk",
+    "send_text": "Messaging"
   },
   "areas": [
     { "area": "Reports", "patterns": ["^run_.*_report$"] },
-    { "area": "Support", "patterns": ["ticket"] },
-    { "area": "Documents and signatures", "patterns": ["document"] },
-    { "area": "Marketing", "patterns": ["audience", "campaign", "email_cannon"] },
+    { "area": "Support", "patterns": ["ticket", "held_mail"] },
+    { "area": "Documents and signatures", "patterns": ["document", "signing_identit", "template_signers"] },
+    { "area": "Marketing", "patterns": ["audience", "campaign", "email_cannon", "found_business", "drip"] },
     { "area": "Quizzes", "patterns": ["quiz"] },
     { "area": "Checklists and flows", "patterns": ["checklist", "flow"] },
     { "area": "Skills", "patterns": ["skill"] },
     { "area": "Silos", "patterns": ["silo"] },
-    { "area": "Deals", "patterns": ["deal"] },
+    { "area": "Deals", "patterns": ["deal", "pipeline"] },
+    { "area": "Team and Client Talk", "patterns": ["talk", "topic"] },
+    { "area": "Reputation and reviews", "patterns": ["(^|_)review", "reputation"] },
     { "area": "Projects and tasks", "patterns": ["work_request", "project", "task"] },
     { "area": "Time tracking", "patterns": ["timer", "time_entry", "timesheet", "^log_time$"] },
+    { "area": "Appointments and reminders", "patterns": ["appointment", "calendar", "reminder"] },
     { "area": "Expenses", "patterns": ["expense"] },
     { "area": "Invoicing and payments", "patterns": ["invoice", "estimate", "proposal", "payment", "subscription", "balance", "_item$", "sales_room"] },
     { "area": "CRM", "patterns": ["contact", "company", "circle", "note", "follow_up", "portal_invite"] },
     { "area": "Staff and teams", "patterns": ["staff", "colleague", "team"] },
-    { "area": "Messaging", "patterns": ["text_number", "message", "sms"] },
+    { "area": "Messaging", "patterns": ["text_number", "text_thread", "text_consent", "message", "sms"] },
+    { "area": "Forms and setup", "patterns": ["_form$", "custom_field", "dashboard", "portal_page", "automation"] },
     { "area": "Branding", "patterns": ["branding"] }
   ]
 }
