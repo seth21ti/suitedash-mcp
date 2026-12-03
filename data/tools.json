@@ -8,6 +8,18 @@
   ],
   "tools": [
     {
+      "name": "accept_found_businesses",
+      "title": "Convert Businesses to Leads",
+      "description": "Asks the person to confirm in the app before it acts. Add businesses a Target Audience search found to the CRM as Lead companies, in the background; asked first.",
+      "annotations": {
+        "title": "Convert Businesses to Leads",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "act_on_timers",
       "title": "Update Several Timers",
       "description": "Asks the person to confirm in the app before it acts. Complete, pause, resume, delete, restore or move several timers to other work at once; each skipped one says why.",
@@ -20,6 +32,18 @@
       }
     },
     {
+      "name": "activate_company",
+      "title": "Activate Company",
+      "description": "Asks the person to confirm in the app before it acts. Bring an inactive company back with the primary contact you name, as its page does; it can email them.",
+      "annotations": {
+        "title": "Activate Company",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "activate_email_cannon",
       "title": "Activate Email Cannon Template",
       "description": "Asks the person to confirm in the app before it acts. Activate a draft Email Cannon, a saved email template, so it can be sent; emails no one; an active one is left as it is.",
@@ -29,6 +53,30 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "activate_staff_member",
+      "title": "Activate Staff Member",
+      "description": "Asks the person to confirm in the app before it acts. Set an inactive colleague active so they can sign in again. Not for resending an invite.",
+      "annotations": {
+        "title": "Activate Staff Member",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "add_audience_drip",
+      "title": "Add Audience Drip",
+      "description": "Asks the person to confirm in the app before it acts. Add an email drip, or an action drip that runs automations, to an audience, sent a set time after (or before) its date.",
+      "annotations": {
+        "title": "Add Audience Drip",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     },
     {
@@ -68,6 +116,54 @@
       }
     },
     {
+      "name": "add_deal_note",
+      "title": "Add Deal Note",
+      "description": "Asks the person to confirm in the app before it acts. Add a note to a deal, as its Notes box does, such as what was said on a call; it is filed with the deal's client.",
+      "annotations": {
+        "title": "Add Deal Note",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "add_found_businesses_to_audience",
+      "title": "Add Found Businesses to Audience",
+      "description": "Asks the person to confirm in the app before it acts. Add businesses a Target Audience search found to a Marketing audience, or a new one; asked first.",
+      "annotations": {
+        "title": "Add Found Businesses to Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "add_reminder",
+      "title": "Add Reminder",
+      "description": "Asks the person to confirm in the app before it acts. Add an email, text or bell reminder: the person's panel, a follow-up, an appointment, or calendar or account defaults.",
+      "annotations": {
+        "title": "Add Reminder",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "add_review_site",
+      "title": "Create Review Site",
+      "description": "Asks the person to confirm in the app before it acts. Add a review site, a button clients asked for a review are offered, from the listing or address the person gives.",
+      "annotations": {
+        "title": "Create Review Site",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "add_staff_to_team",
       "title": "Add Staff to Team",
       "description": "Asks the person to confirm in the app before it acts. Add one staff member to a team by staff user ID and team ID. Members gain access to what the team can reach.",
@@ -89,6 +185,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "add_talk_note",
+      "title": "Add Client Talk Note",
+      "description": "Asks the person to confirm in the app before it acts. Write a staff-only note on a Client Talk topic; the client never sees it or hears of it.",
+      "annotations": {
+        "title": "Add Client Talk Note",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     },
     {
@@ -153,10 +261,10 @@
     },
     {
       "name": "answer_flow_help",
-      "title": "Reply to Flow Help Request",
+      "title": "Reply to FLOW Help Request",
       "description": "Asks the person to confirm in the app before it acts. Answer a help request on a flow step; the person on the flow is emailed the reply.",
       "annotations": {
-        "title": "Reply to Flow Help Request",
+        "title": "Reply to FLOW Help Request",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -176,6 +284,18 @@
       }
     },
     {
+      "name": "apply_drip_sequence",
+      "title": "Apply Drip Sequence",
+      "description": "Asks the person to confirm in the app before it acts. Add a saved drip sequence's drips to an audience, or replace the audience's drips with them; members start getting them.",
+      "annotations": {
+        "title": "Apply Drip Sequence",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "apply_project_template",
       "title": "Apply Task Template to Project",
       "description": "Asks the person to confirm in the app before it acts. Apply one of the account's task templates to a project, dated from a chosen day.",
@@ -185,6 +305,54 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "apply_reminders_to_all",
+      "title": "Apply Reminders to All",
+      "description": "Asks the person to confirm in the app before it acts. Replace one kind of reminder on upcoming follow-ups or appointments with the person's, calendar or account defaults.",
+      "annotations": {
+        "title": "Apply Reminders to All",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "approve_estimate",
+      "title": "Approve Estimate",
+      "description": "Asks the person to confirm in the app before it acts. Record a client's acceptance of an open estimate; emails its owner, runs item automations, converts if set to.",
+      "annotations": {
+        "title": "Approve Estimate",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "archive_estimate",
+      "title": "Archive Estimate",
+      "description": "Asks the person to confirm in the app before it acts. Archive an estimate, moving it off the Estimates list with its status kept; it can be restored.",
+      "annotations": {
+        "title": "Archive Estimate",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "archive_invoice",
+      "title": "Archive Invoice",
+      "description": "Asks the person to confirm in the app before it acts. Archive an invoice, moving it off the Invoices list with its status kept; it can be restored.",
+      "annotations": {
+        "title": "Archive Invoice",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -224,6 +392,18 @@
       }
     },
     {
+      "name": "ask_for_review",
+      "title": "Send Review Request",
+      "description": "Asks the person to confirm in the app before it acts. Email one client the account's review request, held to its sending rules; it says which rule held one back.",
+      "annotations": {
+        "title": "Send Review Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "assign_checklist",
       "title": "Create Checklist Assignment",
       "description": "Asks the person to confirm in the app before it acts. Give a person a checklist by its title; the person is emailed.",
@@ -237,10 +417,10 @@
     },
     {
       "name": "assign_flow",
-      "title": "Assign a Flow",
+      "title": "Assign a FLOW",
       "description": "Asks the person to confirm in the app before it acts. Put a person on an on-demand flow by its title, keeping their other flows; the person is emailed.",
       "annotations": {
-        "title": "Assign a Flow",
+        "title": "Assign a FLOW",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -256,6 +436,30 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "assign_staff_training",
+      "title": "Assign Staff Training",
+      "description": "Asks the person to confirm in the app before it acts. Give colleagues a Portal Page as training by title; anyone who has it is skipped. Not for Courses, flows, checklists.",
+      "annotations": {
+        "title": "Assign Staff Training",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "assign_talk_topics",
+      "title": "Assign Talk Topics",
+      "description": "Asks the person to confirm in the app before it acts. Give one or several Talk topics of a named project to a colleague, who gets a bell and an email, or to nobody.",
+      "annotations": {
+        "title": "Assign Talk Topics",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },
@@ -320,6 +524,30 @@
       }
     },
     {
+      "name": "bulk_delete_deals",
+      "title": "Delete Several Deals",
+      "description": "Asks the person to confirm in the app before it acts. Delete several or all deals at once, named or matching the Deals list's filters; they leave every board and list.",
+      "annotations": {
+        "title": "Delete Several Deals",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "bulk_edit_deals",
+      "title": "Update Several Deals",
+      "description": "Asks the person to confirm in the app before it acts. Set close date, stage, chance of winning, won/lost and more on several or all deals, named or by the Deals filters.",
+      "annotations": {
+        "title": "Update Several Deals",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "cancel_checklist",
       "title": "Cancel Checklist",
       "description": "Asks the person to confirm in the app before it acts. Cancel a person's open checklist, taking them off it; its step history is kept.",
@@ -344,6 +572,30 @@
       }
     },
     {
+      "name": "cancel_ticket_customer_change",
+      "title": "Cancel Ticket Customer Change",
+      "description": "Asks the person to confirm in the app before it acts. Let a ready customer-change review go, changing nothing, so colleagues can change that conversation's customer again.",
+      "annotations": {
+        "title": "Cancel Ticket Customer Change",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "change_audience_drip",
+      "title": "Update Audience Drip",
+      "description": "Asks the person to confirm in the app before it acts. Change an audience drip's name, timing, email words or automations, or pause or un-pause it (only the fields you name).",
+      "annotations": {
+        "title": "Update Audience Drip",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "change_quiz_attempts",
       "title": "Adjust Quiz Attempts",
       "description": "Asks the person to confirm in the app before it acts. Give a student a fresh set of attempts at a quiz in a course, or reset them, by a course_stops result_id.",
@@ -353,6 +605,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "change_target_audience_icon",
+      "title": "Update Target Audience Icon",
+      "description": "Asks the person to confirm in the app before it acts. Change a saved Target Audience description's picture, or clear it back to the suggested one; it is asked first.",
+      "annotations": {
+        "title": "Update Target Audience Icon",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -392,6 +656,18 @@
       }
     },
     {
+      "name": "complete_ticket_customer_change",
+      "title": "Complete Ticket Customer Change",
+      "description": "Asks the person to confirm in the app before it acts. Confirm a ready customer change: move the support conversation to the new client, who sees its messages and replies.",
+      "annotations": {
+        "title": "Complete Ticket Customer Change",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "convert_contact",
       "title": "Convert Contact",
       "description": "Asks the person to confirm in the app before it acts. Move a lead to prospect or client, or a prospect to client, as Convert on the CRM screen does; it gets a portal login.",
@@ -400,6 +676,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "convert_estimate_to_invoice",
+      "title": "Convert Estimate to Invoice",
+      "description": "Asks the person to confirm in the app before it acts. Turn an approved estimate into an open, numbered invoice; emails the client only if the estimate is set to.",
+      "annotations": {
+        "title": "Convert Estimate to Invoice",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },
@@ -452,9 +740,21 @@
       }
     },
     {
+      "name": "correct_review_answer",
+      "title": "Update Review Answer",
+      "description": "Asks the person to confirm in the app before it acts. Fix the words, the client's name or role in one client's review answer, or credit the client less fully.",
+      "annotations": {
+        "title": "Update Review Answer",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "create_audience",
       "title": "Create Audience",
-      "description": "Asks the person to confirm in the app before it acts. Create an empty marketing audience with a name. It reaches nobody until people are added to it.",
+      "description": "Asks the person to confirm in the app before it acts. Create an empty marketing audience with a name, or the audience one of the account's circles keeps. Emails nobody.",
       "annotations": {
         "title": "Create Audience",
         "readOnlyHint": false,
@@ -500,6 +800,18 @@
       }
     },
     {
+      "name": "create_custom_field",
+      "title": "Create Custom Field",
+      "description": "Asks the person to confirm in the app before it acts. Add a custom field to a kind of record, with its type and, for a choice field, its options, as the screen does.",
+      "annotations": {
+        "title": "Create Custom Field",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_deal",
       "title": "Create Deal",
       "description": "Asks the person to confirm in the app before it acts. Add a new sales deal (opportunity) for a contact in a pipeline: its value, expected close and stage.",
@@ -517,6 +829,18 @@
       "description": "Asks the person to confirm in the app before it acts. Make a draft document from a template for a client. It emails nobody; sending it is another step.",
       "annotations": {
         "title": "Create Document from Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_document_generator",
+      "title": "Create Document Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a document generator with its text and default signers, a draft under Signing Identities. It sends nothing.",
+      "annotations": {
+        "title": "Create Document Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -560,6 +884,18 @@
       }
     },
     {
+      "name": "create_form",
+      "title": "Create Form",
+      "description": "Asks the person to confirm in the app before it acts. Create a form with its type, questions and on-submit steps, active at once; the answer gives its link to send.",
+      "annotations": {
+        "title": "Create Form",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_invoice_draft",
       "title": "Create Draft Invoice",
       "description": "Draft an invoice for a client. It is never sent; a person decides that.",
@@ -596,6 +932,18 @@
       }
     },
     {
+      "name": "create_pipeline",
+      "title": "Create Pipeline",
+      "description": "Asks the person to confirm in the app before it acts. Create a sales pipeline in a currency the account offers, with its stages in order, each with a likelihood of winning.",
+      "annotations": {
+        "title": "Create Pipeline",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_project",
       "title": "Create Project",
       "description": "Asks the person to confirm in the app before it acts. Start a project for a client. Dates are written the way this account writes them.",
@@ -608,11 +956,35 @@
       }
     },
     {
+      "name": "create_project_generator",
+      "title": "Create Project Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a project generator, optionally with the task list its projects start with. It never sets a recurring schedule.",
+      "annotations": {
+        "title": "Create Project Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_proposal",
       "title": "Create Draft Proposal",
       "description": "Draft a proposal: a document of pages, not a bill. It is never sent.",
       "annotations": {
         "title": "Create Draft Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_signing_identity",
+      "title": "Create Signing Identity",
+      "description": "Add a Signing Identity for document generators to copy: a staff member, the client, or someone named later.",
+      "annotations": {
+        "title": "Create Signing Identity",
         "readOnlyHint": false,
         "destructiveHint": false,
         "idempotentHint": false,
@@ -652,6 +1024,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_audience",
+      "title": "Delete Audience",
+      "description": "Asks the person to confirm in the app before it acts. Delete an audience and its subscribers and drips for good; refused while a campaign still mails it or a Circle keeps it.",
+      "annotations": {
+        "title": "Delete Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": false
       }
     },
@@ -697,6 +1081,30 @@
       "description": "Asks the person to confirm in the app before it acts. Delete a deal for good; it leaves the pipeline board and the Deals list.",
       "annotations": {
         "title": "Delete Deal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_deal_generators",
+      "title": "Delete Deal Generators",
+      "description": "Asks the person to confirm in the app before it acts. Delete deal generators from a pipeline; forms and automations using them stop creating deals, existing deals stay.",
+      "annotations": {
+        "title": "Delete Deal Generators",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_deal_note",
+      "title": "Delete Deal Note",
+      "description": "Asks the person to confirm in the app before it acts. Delete a note on a deal, as the note's Delete on the deal does.",
+      "annotations": {
+        "title": "Delete Deal Note",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -764,6 +1172,18 @@
       }
     },
     {
+      "name": "delete_item",
+      "title": "Delete Item",
+      "description": "Asks the person to confirm in the app before it acts. Delete a saved item no longer sold, with its automations; lines already on invoices stay. Never a tax or a discount.",
+      "annotations": {
+        "title": "Delete Item",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_note",
       "title": "Delete Note",
       "description": "Asks the person to confirm in the app before it acts. Delete a note as the note screen lets the person asking; a note that came from a support ticket stays.",
@@ -773,6 +1193,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "delete_pipelines",
+      "title": "Delete Pipelines",
+      "description": "Asks the person to confirm in the app before it acts. Delete pipelines with their stages and stage automations; their deal generators move to another pipeline.",
+      "annotations": {
+        "title": "Delete Pipelines",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -800,6 +1232,42 @@
       }
     },
     {
+      "name": "delete_reminder",
+      "title": "Delete Reminder",
+      "description": "Asks the person to confirm in the app before it acts. Remove one reminder: the person's panel, a follow-up, an appointment, or calendar or account appointment defaults.",
+      "annotations": {
+        "title": "Delete Reminder",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_review_answer",
+      "title": "Delete Review Answer",
+      "description": "Asks the person to confirm in the app before it acts. Delete one client's review answer for good, as the Responses screen lets the account's owner; it cannot be undone.",
+      "annotations": {
+        "title": "Delete Review Answer",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "delete_review_site",
+      "title": "Delete Review Site",
+      "description": "Asks the person to confirm in the app before it acts. Delete a review site for good; one clients answered through is kept, and switching it off stops offering it instead.",
+      "annotations": {
+        "title": "Delete Review Site",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "delete_staff_member",
       "title": "Deactivate Staff Member",
       "description": "Asks the person to confirm in the app before it acts. Remove a colleague as the staff screen's Set Inactive does: the login closes, the record stays and can be restored.",
@@ -821,6 +1289,66 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "delete_talk_decision",
+      "title": "Delete Talk Decision",
+      "description": "Asks the person to confirm in the app before it acts. Delete a Team Talk decision for everyone, taking it out of the Decisions log; History keeps its words.",
+      "annotations": {
+        "title": "Delete Talk Decision",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_talk_note",
+      "title": "Delete Client Talk Note",
+      "description": "Asks the person to confirm in the app before it acts. Delete a staff-only note the person wrote on a Client Talk topic; History keeps its words.",
+      "annotations": {
+        "title": "Delete Client Talk Note",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_talk_reply",
+      "title": "Delete Talk Reply",
+      "description": "Asks the person to confirm in the app before it acts. Delete a reply the person posted in a Team Talk or Client Talk topic, with the replies and notes answering it.",
+      "annotations": {
+        "title": "Delete Talk Reply",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_talk_topics",
+      "title": "Delete Talk Topics",
+      "description": "Asks the person to confirm in the app before it acts. Delete one or several Talk topics of a named project with all their replies; nobody is told and it cannot be undone.",
+      "annotations": {
+        "title": "Delete Talk Topics",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_target_audience_description",
+      "title": "Delete Target Audience",
+      "description": "Asks the person to confirm in the app before it acts. Delete a saved Target Audience description for good, only one never searched; it is asked first.",
+      "annotations": {
+        "title": "Delete Target Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -860,6 +1388,18 @@
       }
     },
     {
+      "name": "delete_ticket",
+      "title": "Delete Support Ticket",
+      "description": "Asks the person to confirm in the app before it acts. Delete a support conversation and its files for good, such as spam; nothing restores it, unlike a status change.",
+      "annotations": {
+        "title": "Delete Support Ticket",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_time_entry",
       "title": "Delete Time Entry",
       "description": "Asks the person to confirm in the app before it acts. Delete selected stretches of a timer by ID. If any stretch is running or invoiced, none are deleted.",
@@ -884,6 +1424,30 @@
       }
     },
     {
+      "name": "delete_work_request",
+      "title": "Delete Work Request",
+      "description": "Asks the person to confirm in the app before it acts. Delete a client's work request to the Trash, as its Delete does; its attachments go for good.",
+      "annotations": {
+        "title": "Delete Work Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "describe_target_audience",
+      "title": "Preview Target Audience",
+      "description": "Read who and where a sentence describes; a new sentence uses a little A.I. allowance, once. Saves no description.",
+      "annotations": {
+        "title": "Preview Target Audience",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "download_document_pdf",
       "title": "Get Document PDF",
       "description": "Get a document's PDF link and, for an uploaded PDF, its signed-copy page; other PDFs already hold the signatures.",
@@ -892,6 +1456,42 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_estimate",
+      "title": "Duplicate Estimate",
+      "description": "Copy an estimate into a new draft with the same lines, people and custom fields. Nothing is sent.",
+      "annotations": {
+        "title": "Duplicate Estimate",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_expense",
+      "title": "Duplicate Expense",
+      "description": "Copy an expense into a new draft with the same lines. Nothing is billed.",
+      "annotations": {
+        "title": "Duplicate Expense",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_invoice",
+      "title": "Duplicate Invoice",
+      "description": "Copy an invoice into a new draft with the same lines and custom fields. Nothing is sent.",
+      "annotations": {
+        "title": "Duplicate Invoice",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
         "openWorldHint": false
       }
     },
@@ -908,6 +1508,78 @@
       }
     },
     {
+      "name": "duplicate_proposal",
+      "title": "Duplicate Proposal",
+      "description": "Copy a proposal into a new draft with the same pages, people and automations. Nothing is sent.",
+      "annotations": {
+        "title": "Duplicate Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "edit_talk_note",
+      "title": "Update Client Talk Note",
+      "description": "Asks the person to confirm in the app before it acts. Rewrite a staff-only note the person wrote on a Client Talk topic; never a colleague's note.",
+      "annotations": {
+        "title": "Update Client Talk Note",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "edit_talk_reply",
+      "title": "Update Talk Reply",
+      "description": "Asks the person to confirm in the app before it acts. Correct the words of a message the person wrote in a Team Talk or Client Talk topic; never another person's.",
+      "annotations": {
+        "title": "Update Talk Reply",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "erase_history_words",
+      "title": "Delete Talk History Words",
+      "description": "Asks the person to confirm in the app before it acts. Erase for good the words one Talk topic History entry kept: a reply's earlier or deleted words.",
+      "annotations": {
+        "title": "Delete Talk History Words",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "estimate_target_audience_search",
+      "title": "Preview Target Audience Search",
+      "description": "Say how many businesses a Target Audience search researches and how much A.I. allowance it uses. Spends nothing.",
+      "annotations": {
+        "title": "Preview Target Audience Search",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_appointments",
+      "title": "Find Appointments",
+      "description": "Find or list booked appointments by name, client, host, calendar or status, upcoming or past.",
+      "annotations": {
+        "title": "Find Appointments",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_audience",
       "title": "Find Audiences",
       "description": "Find or list audiences by name. Results include audience IDs and subscriber counts from the Audiences list.",
@@ -920,11 +1592,35 @@
       }
     },
     {
+      "name": "find_calendars",
+      "title": "Find Appointment Generators",
+      "description": "Find or list the appointment calendars people book (Appointment Generators) by name, status, free or paid, or staff.",
+      "annotations": {
+        "title": "Find Appointment Generators",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_campaign",
       "title": "Find Campaigns",
       "description": "Find or list marketing campaigns by title or status. Results include campaign IDs.",
       "annotations": {
         "title": "Find Campaigns",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_checklist",
+      "title": "Find Checklists",
+      "description": "Find or list checklists by title, with whom each one is for, as the Checklists list shows them.",
+      "annotations": {
+        "title": "Find Checklists",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -946,7 +1642,7 @@
     {
       "name": "find_colleague",
       "title": "Find Staff Members",
-      "description": "Find or list colleagues by name, email, role, job title or last visit, oldest or newest first. Results include user IDs.",
+      "description": "Find or list colleagues by name, email, role, job title or last visit, oldest or newest first, with their user IDs.",
       "annotations": {
         "title": "Find Staff Members",
         "readOnlyHint": true,
@@ -980,6 +1676,18 @@
       }
     },
     {
+      "name": "find_dashboard",
+      "title": "Find Dashboards",
+      "description": "Find or list dashboards by title, last change or fallback, with who each is assigned to. Use before adding one.",
+      "annotations": {
+        "title": "Find Dashboards",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_deal",
       "title": "Find Deals",
       "description": "Find or list deals by title, contact, pipeline, stage, category, close date, amount, result, followed, oldest or newest.",
@@ -992,9 +1700,33 @@
       }
     },
     {
+      "name": "find_deal_exports",
+      "title": "Find Deal Exports",
+      "description": "List deals exports with their state, progress, failure reason and download link, by file name, day or status.",
+      "annotations": {
+        "title": "Find Deal Exports",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_deal_generator",
+      "title": "Find Deal Generators",
+      "description": "Find or list Deal Generators by title, value, category, pipeline or stage, with the deals each one creates.",
+      "annotations": {
+        "title": "Find Deal Generators",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_documents",
       "title": "Find Documents",
-      "description": "Find documents sent for signature, and drafts, by title, the person they are for or a signer, or where signing stands.",
+      "description": "Find contracts and other documents sent for signature, and drafts, by title, the person, a signer or signing status.",
       "annotations": {
         "title": "Find Documents",
         "readOnlyHint": true,
@@ -1040,11 +1772,47 @@
       }
     },
     {
+      "name": "find_flow",
+      "title": "Find FLOWs",
+      "description": "Find or list onboarding flows by title, with each one's type and audience, as the Flows list shows them.",
+      "annotations": {
+        "title": "Find FLOWs",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_follow_up",
       "title": "Find Follow-Ups",
       "description": "Find or list follow-ups by status, category, contact, host, due dates or name, or oldest or newest first.",
       "annotations": {
         "title": "Find Follow-Ups",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_form",
+      "title": "Find Forms",
+      "description": "Find or list forms by title or type, with each one's type and whether it is active. Use before adding a form.",
+      "annotations": {
+        "title": "Find Forms",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_held_mail",
+      "title": "Find Held Mail",
+      "description": "Find or list the mail Support holds as suspected spam, as the Held Mail review list shows it.",
+      "annotations": {
+        "title": "Find Held Mail",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1100,11 +1868,47 @@
       }
     },
     {
+      "name": "find_pipeline",
+      "title": "Find Pipeline",
+      "description": "Find or list sales pipelines by name or the stages they hold, with their stage counts. Use before reading a pipeline.",
+      "annotations": {
+        "title": "Find Pipeline",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_portal_page",
+      "title": "Find Portal Pages",
+      "description": "Find or list client portal pages by title, category or creator, with who sees each. Use before adding a portal page.",
+      "annotations": {
+        "title": "Find Portal Pages",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_project",
       "title": "Find Projects",
       "description": "Find or list visible projects by name, oldest or newest first. Results include project IDs.",
       "annotations": {
         "title": "Find Projects",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_project_generator",
+      "title": "Find Project Generators",
+      "description": "Find or list Project Generators by their name or the project name each gives, with whether it still needs setup.",
+      "annotations": {
+        "title": "Find Project Generators",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1136,6 +1940,42 @@
       }
     },
     {
+      "name": "find_review_answers",
+      "title": "Find Review Answers",
+      "description": "List clients' review answers, newest first so this week's lead, by words, view or how recent, as Responses shows them.",
+      "annotations": {
+        "title": "Find Review Answers",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_review_requests",
+      "title": "Find Review Requests",
+      "description": "List review requests sent to clients and whether each is waiting, answered or declined, as Reputation's Activity shows.",
+      "annotations": {
+        "title": "Find Review Requests",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_review_sites",
+      "title": "Find Review Sites",
+      "description": "List the review sites clients asked for a review are offered as buttons, in the order clients see them.",
+      "annotations": {
+        "title": "Find Review Sites",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_sales_room",
       "title": "Find Sales Rooms",
       "description": "Find or list prospects' Sales Rooms (private links to a sales page design) by contact, design, status, oldest or newest.",
@@ -1148,11 +1988,59 @@
       }
     },
     {
+      "name": "find_signing_identities",
+      "title": "Find Signing Identities",
+      "description": "List the Signing Identities that document generators copy, with each one's type and how many generators use it.",
+      "annotations": {
+        "title": "Find Signing Identities",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_subscription",
       "title": "Find Subscriptions",
       "description": "Find or list clients' recurring subscriptions by number, client, plan or status, oldest or newest first.",
       "annotations": {
         "title": "Find Subscriptions",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_talk_topics",
+      "title": "Find Talk Topics",
+      "description": "List a named project's Team Talk or Client Talk topics, open or closed, filtered and sorted as its Talk tab does.",
+      "annotations": {
+        "title": "Find Talk Topics",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_target_audience_businesses",
+      "title": "Find Target Audience Businesses",
+      "description": "List the businesses or practices a finished Target Audience search turned up, by name or town, a page at a time.",
+      "annotations": {
+        "title": "Find Target Audience Businesses",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_target_audience_descriptions",
+      "title": "Find Target Audiences",
+      "description": "List the account's saved Target Audience descriptions, newest first, or read one by its uuid.",
+      "annotations": {
+        "title": "Find Target Audiences",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1177,6 +2065,18 @@
       "description": "Find or list teams by name, oldest or newest first, as shown in the Teams list. Results include team IDs.",
       "annotations": {
         "title": "Find Teams",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_text_thread",
+      "title": "Find Text Conversations",
+      "description": "Find or list text conversations by a contact's name or number, or only unread ones, as the text inbox lists them.",
+      "annotations": {
+        "title": "Find Text Conversations",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1232,6 +2132,18 @@
       }
     },
     {
+      "name": "follow_talk_topics",
+      "title": "Set Talk Topics Followed",
+      "description": "Asks the person to confirm in the app before it acts. Follow or unfollow one or several Talk topics of a named project, for the person asking alone; nobody is told.",
+      "annotations": {
+        "title": "Set Talk Topics Followed",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "generate_sales_room",
       "title": "Generate Sales Room for Contact",
       "description": "Asks the person to confirm in the app before it acts. Generate a contact's own Sales Room from a design and, as the design says, email them its private link.",
@@ -1244,6 +2156,78 @@
       }
     },
     {
+      "name": "get_reputation_overview",
+      "title": "Get Reputation Overview",
+      "description": "Read the Reputation Overview: request, answer and review site numbers, and the latest answers clients gave.",
+      "annotations": {
+        "title": "Get Reputation Overview",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_review_answer",
+      "title": "Get Review Answer Details",
+      "description": "Read one client's review answer: their words and name, whether they allowed sharing, and who decided what on it.",
+      "annotations": {
+        "title": "Get Review Answer Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_review_request",
+      "title": "Get Review Request Details",
+      "description": "Read one review request: whom it asked, when it was sent, how each delivery went, and whether it was answered.",
+      "annotations": {
+        "title": "Get Review Request Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_talk_topic",
+      "title": "Get Talk Topic Details",
+      "description": "Read one Talk topic of a named project, a page of its latest messages and its linked records, without marking it read.",
+      "annotations": {
+        "title": "Get Talk Topic Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_target_audience_search_progress",
+      "title": "Get Target Audience Progress",
+      "description": "Say how a Target Audience search is going: whether it finished, where it stands and what it found. Moves nothing on.",
+      "annotations": {
+        "title": "Get Target Audience Progress",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_ticket_customer_change",
+      "title": "Get Ticket Customer Change",
+      "description": "Read where a support conversation's customer change stands: being prepared or ready, and the new customer it names.",
+      "annotations": {
+        "title": "Get Ticket Customer Change",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "link_contact_to_company",
       "title": "Link Contact to Company",
       "description": "Asks the person to confirm in the app before it acts. Link a contact in no company to a company, as Add Contact on its page does; it can email them the circle's files.",
@@ -1253,6 +2237,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "link_invoice_to_topic",
+      "title": "Link Invoice to Client Talk",
+      "description": "Asks the person to confirm in the app before it acts. Link one of the client's own invoices to a Client Talk topic of a named project; nobody is told.",
+      "annotations": {
+        "title": "Link Invoice to Client Talk",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -1276,6 +2272,30 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_client_balances",
+      "title": "Find Client Balances",
+      "description": "List every client with credit, hours or sessions on account, the low ones too.",
+      "annotations": {
+        "title": "Find Client Balances",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_silos",
+      "title": "List Silos",
+      "description": "Lists the Silos the signed-in staff member can search, with their IDs, names and what each covers.",
+      "annotations": {
+        "title": "List Silos",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
         "openWorldHint": false
       }
     },
@@ -1312,6 +2332,42 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "make_tasks_from_messages",
+      "title": "Create Tasks from Talk Messages",
+      "description": "Asks the person to confirm in the app before it acts. Turn chosen messages of a project's Talk topic into tasks, as its work panel does; the assignee is told.",
+      "annotations": {
+        "title": "Create Tasks from Talk Messages",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "mark_talk_topic_read",
+      "title": "Set Talk Topic as Read",
+      "description": "Asks the person to confirm in the app before it acts. Mark one Talk topic of a named project read for the person asking and clear their notices about it.",
+      "annotations": {
+        "title": "Set Talk Topic as Read",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "mark_timer_billed",
+      "title": "Set Timer as Billed",
+      "description": "Asks the person to confirm in the app before it acts. Mark a timer billed with no invoice, for time invoiced elsewhere; cannot be undone.",
+      "annotations": {
+        "title": "Set Timer as Billed",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": false
       }
     },
@@ -1364,6 +2420,30 @@
       }
     },
     {
+      "name": "pin_talk_topics",
+      "title": "Set Talk Topics Pinned",
+      "description": "Asks the person to confirm in the app before it acts. Pin or unpin one or several Talk topics of a named project at the top of the person's own list alone; nobody is told.",
+      "annotations": {
+        "title": "Set Talk Topics Pinned",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "preview_document_template",
+      "title": "Preview Document Template",
+      "description": "Show a document template's text filled in for one client, without making a document.",
+      "annotations": {
+        "title": "Preview Document Template",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "preview_timer_billing",
       "title": "Preview Timer Billing",
       "description": "Price billing one timer's time, or several timers' together, before billing: the charge, or why refused; bills nothing.",
@@ -1373,6 +2453,18 @@
         "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "publish_review_answers",
+      "title": "Set Review Answers Published",
+      "description": "Asks the person to confirm in the app before it acts. Publish clients' review answers on the public testimonials; one whose client did not allow sharing stays unpublished.",
+      "annotations": {
+        "title": "Set Review Answers Published",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
       }
     },
     {
@@ -1400,6 +2492,42 @@
       }
     },
     {
+      "name": "read_audience_addition",
+      "title": "Read Audience Addition",
+      "description": "Read how adding found businesses to an audience went, and which wait for a retry or a CRM match.",
+      "annotations": {
+        "title": "Read Audience Addition",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_audience_drips",
+      "title": "Read Audience Drips",
+      "description": "List an audience's drips in order with their timing, emails and actions, and the actions an action drip may run.",
+      "annotations": {
+        "title": "Read Audience Drips",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_automations",
+      "title": "Read Automations",
+      "description": "List the automations a Form, Project, phase, Task, deal stage, drip, generator or template runs, flagging paused ones.",
+      "annotations": {
+        "title": "Read Automations",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_campaign",
       "title": "Get Campaign Details",
       "description": "Read one marketing campaign: its status, schedule, how far its sending has got and whether it was saved for sending.",
@@ -1412,9 +2540,21 @@
       }
     },
     {
+      "name": "read_checklist_people",
+      "title": "Read Checklist People",
+      "description": "List everyone on one checklist, with items ticked of all and the status of each, as its submissions list shows.",
+      "annotations": {
+        "title": "Read Checklist People",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_checklist_progress",
       "title": "Read Checklist Progress",
-      "description": "Read a person's open checklists: steps done of steps in all, and each step by its number, title and done state.",
+      "description": "Read how far a person is on their open checklists: steps done of all, and each step by its number, title and done state.",
       "annotations": {
         "title": "Read Checklist Progress",
         "readOnlyHint": true,
@@ -1438,7 +2578,7 @@
     {
       "name": "read_client_balance",
       "title": "Get Client Balances",
-      "description": "See a client's prepaid balances and their history: credit, prepaid hours, sessions left. Give the client's name or id.",
+      "description": "See what a client holds on account and its history: credit, prepaid hours, sessions left. Give the client's name or id.",
       "annotations": {
         "title": "Get Client Balances",
         "readOnlyHint": true,
@@ -1484,6 +2624,18 @@
       }
     },
     {
+      "name": "read_contact_timeline",
+      "title": "Read Contact Timeline",
+      "description": "Read what happened lately with a contact, or a company and its people, as its Timeline shows: emails, meetings, tasks.",
+      "annotations": {
+        "title": "Read Contact Timeline",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_deal",
       "title": "Get Deal Details",
       "description": "Read one deal: how likely it is, amount, pipeline stage, won or lost, close date, contact, who follows it, history.",
@@ -1520,11 +2672,35 @@
       }
     },
     {
+      "name": "read_deal_notes",
+      "title": "Read Deal Notes",
+      "description": "Read the notes on one deal, newest first, as its Notes list shows them: words, writer, date, who may read them.",
+      "annotations": {
+        "title": "Read Deal Notes",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_document",
       "title": "Get Document Details",
       "description": "Read one document: its status, who it is for, its generator, and each signer, signed or still waiting.",
       "annotations": {
         "title": "Get Document Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_document_template_fields",
+      "title": "Read Document Template Fields",
+      "description": "List the fields and each signer's signature spots a document template's text can hold, and if it is ready for signing.",
+      "annotations": {
+        "title": "Read Document Template Fields",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1556,11 +2732,23 @@
       }
     },
     {
-      "name": "read_flow_progress",
-      "title": "Read Flow Progress",
-      "description": "Read a person's flows: the step each is on, its status, and each help request with the id to answer it.",
+      "name": "read_flow_people",
+      "title": "Read FLOW People",
+      "description": "List everyone on one flow, with the step each is on and its status, as its Submissions list shows them.",
       "annotations": {
-        "title": "Read Flow Progress",
+        "title": "Read FLOW People",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_flow_progress",
+      "title": "Read FLOW Progress",
+      "description": "Read how far a person is on their flows: each one's step and status, and each help request with the id to answer it.",
+      "annotations": {
+        "title": "Read FLOW Progress",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1628,6 +2816,18 @@
       }
     },
     {
+      "name": "read_pipeline",
+      "title": "Read Pipeline",
+      "description": "Read a sales pipeline: its stages in order, each one's likelihood and the automations on entering or leaving it.",
+      "annotations": {
+        "title": "Read Pipeline",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_project",
       "title": "Get Project Details",
       "description": "Read one project as the person asking could open it: open tasks, Custom Fields, and who its tasks can be assigned to.",
@@ -1664,6 +2864,18 @@
       }
     },
     {
+      "name": "read_reminders",
+      "title": "Read Reminders",
+      "description": "Read reminders as their panel lists them: the person's, a follow-up, an appointment, or calendar or account defaults.",
+      "annotations": {
+        "title": "Read Reminders",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_sales_room",
       "title": "Get Sales Room Details",
       "description": "Read one Sales Room: its prospect, design, active or revoked status, private link, when they last opened it.",
@@ -1688,6 +2900,30 @@
       }
     },
     {
+      "name": "read_subscription_log",
+      "title": "Read Subscription Payment Log",
+      "description": "Read why a subscription's payment failed: its payment attempts and the payment error its log window shows.",
+      "annotations": {
+        "title": "Read Subscription Payment Log",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_talk_decisions",
+      "title": "Read Talk Decisions",
+      "description": "Read or list the decisions recorded in one Team Talk topic, or a project's whole Decisions log, a page at a time.",
+      "annotations": {
+        "title": "Read Talk Decisions",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_task",
       "title": "Get Task Details",
       "description": "Read one task in full, its project and who it is assigned to, when the person asking sees it on one of their task lists.",
@@ -1705,6 +2941,18 @@
       "description": "Read one team (its description and the colleagues on it) as the Teams page shows it to the person asking.",
       "annotations": {
         "title": "Get Team Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_text_thread",
+      "title": "Get Text Conversation Details",
+      "description": "Read one text message conversation, newest texts first, with texts waiting to send or refused and why.",
+      "annotations": {
+        "title": "Get Text Conversation Details",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -1748,6 +2996,18 @@
       }
     },
     {
+      "name": "read_topic_history",
+      "title": "Read Talk Topic History",
+      "description": "Read a page of a Talk topic's History: who changed what and when, and the words a reply had before an edit or delete.",
+      "annotations": {
+        "title": "Read Talk Topic History",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_work_request",
       "title": "Get Work Request Details",
       "description": "Read one client's work request: what was asked, its items, answers, messages, price and what it converted to.",
@@ -1772,6 +3032,78 @@
       }
     },
     {
+      "name": "record_talk_decision",
+      "title": "Record Talk Decision",
+      "description": "Asks the person to confirm in the app before it acts. Record, or note, what the team decided in a Team Talk topic from the messages named, in the person's own words.",
+      "annotations": {
+        "title": "Record Talk Decision",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "record_text_consent",
+      "title": "Record Text Consent",
+      "description": "Asks the person to confirm in the app before it acts. Record that a contact agreed to text messages or opted out of them, and how they said so.",
+      "annotations": {
+        "title": "Record Text Consent",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "reject_found_businesses",
+      "title": "Set Found Businesses Rejected",
+      "description": "Asks the person to confirm in the app before it acts. Turn down businesses a Target Audience search found, so later searches of the same description leave them out.",
+      "annotations": {
+        "title": "Set Found Businesses Rejected",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "release_held_mail",
+      "title": "Release Held Mail",
+      "description": "Asks the person to confirm in the app before it acts. Release held mail into Support as if it just arrived, skipping the spam check; its sender may get the auto-reply.",
+      "annotations": {
+        "title": "Release Held Mail",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "release_invoice_as_open",
+      "title": "Release Invoice as Open",
+      "description": "Asks the person to confirm in the app before it acts. Reopen an Error invoice, deleting recovery and unconfirmed payments; payment-due reminders email the client until paid.",
+      "annotations": {
+        "title": "Release Invoice as Open",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "release_invoice_as_paid",
+      "title": "Release Invoice as Paid",
+      "description": "Asks the person to confirm in the app before it acts. For an Error invoice whose charge went through: record its recovery payment and set it paid; paid automations may run.",
+      "annotations": {
+        "title": "Release Invoice as Paid",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "remind_document_signers",
       "title": "Remind Document Signers",
       "description": "Asks the person to confirm in the app before it acts. Remind a document's waiting signers to sign: each one still asked is emailed a reminder now.",
@@ -1781,6 +3113,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "remove_audience_drip",
+      "title": "Remove Audience Drip",
+      "description": "Asks the person to confirm in the app before it acts. Remove a drip from an audience; members still waiting for it never get it.",
+      "annotations": {
+        "title": "Remove Audience Drip",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -1832,6 +3176,54 @@
       }
     },
     {
+      "name": "remove_from_audience",
+      "title": "Remove from Audience",
+      "description": "Asks the person to confirm in the app before it acts. Remove a test or mistyped address from an audience. Not for someone asking off a list, who is unsubscribed instead.",
+      "annotations": {
+        "title": "Remove from Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "remove_from_flow",
+      "title": "Remove from FLOW",
+      "description": "Asks the person to confirm in the app before it acts. Take a person off a flow they are partway through; the assignment goes for good, their answers stay, nobody is emailed.",
+      "annotations": {
+        "title": "Remove from FLOW",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "remove_signing_identity",
+      "title": "Remove Signing Identity",
+      "description": "Asks the person to confirm in the app before it acts. Take a Signing Identity off the list. Generators and documents that copied it keep their copy.",
+      "annotations": {
+        "title": "Remove Signing Identity",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "remove_staff_from_team",
+      "title": "Remove Staff from Team",
+      "description": "Asks the person to confirm in the app before it acts. Take one colleague off a team, by the team's and the colleague's ids. They leave its projects and chat.",
+      "annotations": {
+        "title": "Remove Staff from Team",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "remove_task_dependency",
       "title": "Remove Task Dependency",
       "description": "Asks the person to confirm in the app before it acts. Remove a task's dependency, so it no longer waits on the other task, hidden or locked.",
@@ -1868,6 +3260,30 @@
       }
     },
     {
+      "name": "rename_signing_identity",
+      "title": "Update Signing Identity",
+      "description": "Asks the person to confirm in the app before it acts. Rename a Signing Identity. Its type stays, and generators keep the name they copied.",
+      "annotations": {
+        "title": "Update Signing Identity",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "rename_talk_topic",
+      "title": "Update Talk Topic Title",
+      "description": "Asks the person to confirm in the app before it acts. Rename or retitle one Talk topic of a named project; in Client Talk its clients see the new title at once.",
+      "annotations": {
+        "title": "Update Talk Topic Title",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "reopen_deal",
       "title": "Reopen Deal",
       "description": "Asks the person to confirm in the app before it acts. Reopen a won or lost deal, so it is open again in its stage.",
@@ -1877,6 +3293,30 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "reorder_review_sites",
+      "title": "Move Review Sites",
+      "description": "Asks the person to confirm in the app before it acts. Put review sites in a new order, top first: the sites named trade the places they hold, the rest keep theirs.",
+      "annotations": {
+        "title": "Move Review Sites",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "reply_in_talk",
+      "title": "Reply in Talk Topic",
+      "description": "Asks the person to confirm in the app before it acts. Reply in one Team Talk or Client Talk topic of a named project; everyone who follows it is told.",
+      "annotations": {
+        "title": "Reply in Talk Topic",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     },
     {
@@ -1904,6 +3344,18 @@
       }
     },
     {
+      "name": "request_client_approval",
+      "title": "Send Client Approval Request",
+      "description": "Asks the person to confirm in the app before it acts. Ask a client of a Client Talk topic to approve, or sign off on, a task of its project, existing or new for them.",
+      "annotations": {
+        "title": "Send Client Approval Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "resend_document",
       "title": "Resend Document for Signature",
       "description": "Asks the person to confirm in the app before it acts. Resend a document out for signature: everyone still asked to sign is emailed again.",
@@ -1928,6 +3380,42 @@
       }
     },
     {
+      "name": "resend_proposal",
+      "title": "Resend Proposal",
+      "description": "Asks the person to confirm in the app before it acts. Email an open proposal to its client again, as its row's Send or Resend does. Names who is emailed.",
+      "annotations": {
+        "title": "Resend Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "resend_staff_invitation",
+      "title": "Resend Staff Invitation",
+      "description": "Asks the person to confirm in the app before it acts. Email a colleague with no password yet their staff invitation again; its old link stops working. Not for setting active.",
+      "annotations": {
+        "title": "Resend Staff Invitation",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "resolve_template_signers",
+      "title": "Get Template Signers",
+      "description": "Say who would really sign a document from a template for a contact or company, and who cannot be reached.",
+      "annotations": {
+        "title": "Get Template Signers",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "restore_contact",
       "title": "Restore Contact",
       "description": "Asks the person to confirm in the app before it acts. Bring back an inactive contact, as Set Active does; they rejoin their marketing lists.",
@@ -1937,6 +3425,30 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "restore_estimate",
+      "title": "Restore Archived Estimate",
+      "description": "Asks the person to confirm in the app before it acts. Bring an archived estimate back to the Estimates list, in the status it had or Open when none was kept.",
+      "annotations": {
+        "title": "Restore Archived Estimate",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "restore_invoice",
+      "title": "Restore Archived Invoice",
+      "description": "Asks the person to confirm in the app before it acts. Bring an archived invoice back to the Invoices list, in the status it had or the one its payments imply.",
+      "annotations": {
+        "title": "Restore Archived Invoice",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2000,11 +3512,59 @@
       }
     },
     {
+      "name": "resubscribe_to_audience",
+      "title": "Resubscribe to Audience",
+      "description": "Asks the person to confirm in the app before it acts. Put someone who unsubscribed back on an audience; its waiting drip emails and campaigns reach them again.",
+      "annotations": {
+        "title": "Resubscribe to Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "resume_timer",
       "title": "Resume Timer",
       "description": "Asks the person to confirm in the app before it acts. Run a paused or completed timer again by its title or id; running a completed one clears its Completed.",
       "annotations": {
         "title": "Resume Timer",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "retire_flow",
+      "title": "Delete FLOW",
+      "description": "Asks the person to confirm in the app before it acts. Retire (delete) a flow for good: everyone still on it is taken off, it leaves every list and cannot be brought back.",
+      "annotations": {
+        "title": "Delete FLOW",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "reverse_balance_entry",
+      "title": "Undo Balance Entry",
+      "description": "Asks the person to confirm in the app before it acts. Reverse one entry on a client's balance (credit, hours, sessions), once, with a note the client sees.",
+      "annotations": {
+        "title": "Undo Balance Entry",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "revise_talk_decision",
+      "title": "Update Talk Decision",
+      "description": "Asks the person to confirm in the app before it acts. Reword a Team Talk decision or change its rationale, from the revision it was read at; a colleague's newer edit stays.",
+      "annotations": {
+        "title": "Update Talk Decision",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -2192,6 +3752,30 @@
       }
     },
     {
+      "name": "save_target_audience",
+      "title": "Create Target Audience",
+      "description": "Asks the person to confirm in the app before it acts. Save, or keep, a Target Audience description the person agreed with, from its reading; it is asked first.",
+      "annotations": {
+        "title": "Create Target Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "search_silos",
+      "title": "Search Silos",
+      "description": "Searches the Silos available to the signed-in staff member by meaning and returns matching passages. Without silo_ids it searches all of them.",
+      "annotations": {
+        "title": "Search Silos",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "send_campaign",
       "title": "Send Campaign",
       "description": "Asks the person to confirm in the app before it acts. Send a draft campaign now, or schedule it for a stated time, to the audiences named; a sent one never goes again.",
@@ -2264,6 +3848,30 @@
       }
     },
     {
+      "name": "send_test_review_request",
+      "title": "Send Test Review Request",
+      "description": "Asks the person to confirm in the app before it acts. Email the person asking a test of the review request clients get, to their own address only.",
+      "annotations": {
+        "title": "Send Test Review Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "send_text",
+      "title": "Send Text Message",
+      "description": "Asks the person to confirm in the app before it acts. Send a text message into a text inbox conversation; the account pays for the text.",
+      "annotations": {
+        "title": "Send Text Message",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_circle_status",
       "title": "Set Circle Status",
       "description": "Asks the person to confirm in the app before it acts. Switch a circle on or off; off takes its portal access from its members.",
@@ -2300,6 +3908,18 @@
       }
     },
     {
+      "name": "set_default_pipeline",
+      "title": "Set Default Pipeline",
+      "description": "Asks the person to confirm in the app before it acts. Make a pipeline the account's default, the one new deals and the Deals board open on.",
+      "annotations": {
+        "title": "Set Default Pipeline",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "set_follow_up_status",
       "title": "Set Follow-Up Status",
       "description": "Asks the person to confirm in the app before it acts. Mark a follow-up done, which runs its automations, or not done.",
@@ -2312,6 +3932,18 @@
       }
     },
     {
+      "name": "set_invoice_late_fee_exemption",
+      "title": "Set Invoice Late Fee Exemption",
+      "description": "Asks the person to confirm in the app before it acts. Stop late fees on an open or partially paid invoice (exempt true), or resume them (exempt false).",
+      "annotations": {
+        "title": "Set Invoice Late Fee Exemption",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "set_project_status",
       "title": "Set Project Status",
       "description": "Asks the person to confirm in the app before it acts. Set a project's status to one of the account's own; Completed finishes it.",
@@ -2321,6 +3953,42 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "set_talk_decision_agreement",
+      "title": "Set Talk Decision Agreement",
+      "description": "Asks the person to confirm in the app before it acts. Make the person asking agree with a Team Talk decision, or stop agreeing; never anyone else, never its recorder.",
+      "annotations": {
+        "title": "Set Talk Decision Agreement",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "set_talk_topic_status",
+      "title": "Set Talk Topic Status",
+      "description": "Asks the person to confirm in the app before it acts. Move one or several Talk topics of a named project to one of the room's statuses, as the bulk bar does; never Snoozed.",
+      "annotations": {
+        "title": "Set Talk Topic Status",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "set_talk_topic_type",
+      "title": "Set Talk Topic Type",
+      "description": "Asks the person to confirm in the app before it acts. Give one Talk topic of a named project one of the room's types, as its header does.",
+      "annotations": {
+        "title": "Set Talk Topic Type",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2372,6 +4040,30 @@
       }
     },
     {
+      "name": "set_template_signers",
+      "title": "Set Template Signers",
+      "description": "Asks the person to confirm in the app before it acts. Set who signs a document template and in what order; a change that stops an automation or form waits to be confirmed.",
+      "annotations": {
+        "title": "Set Template Signers",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "set_ticket_inbox",
+      "title": "Set Support Ticket Inbox",
+      "description": "Asks the person to confirm in the app before it acts. Move a support conversation to an inbox such as Billing, or add or remove one inbox on it; an inbox is not a tag.",
+      "annotations": {
+        "title": "Set Support Ticket Inbox",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_ticket_priority",
       "title": "Set Support Ticket Priority",
       "description": "Asks the person to confirm in the app before it acts. Set a support conversation's priority to one of the account's own, such as High, Normal or Low.",
@@ -2408,6 +4100,78 @@
       }
     },
     {
+      "name": "settle_audience_addition",
+      "title": "Complete Audience Addition",
+      "description": "Asks the person to confirm in the app before it acts. Retry found businesses an audience addition could not add, or match them to CRM companies; asked first.",
+      "annotations": {
+        "title": "Complete Audience Addition",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "snooze_talk_topic",
+      "title": "Set Client Talk Topic Snoozed",
+      "description": "Asks the person to confirm in the app before it acts. Snooze a Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
+      "annotations": {
+        "title": "Set Client Talk Topic Snoozed",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "start_deals_export",
+      "title": "Start Deals Export",
+      "description": "Asks the person to confirm in the app before it acts. Export deals to a spreadsheet emailed to the person alone: searched, picked by id, or by pipeline, stage, date or value.",
+      "annotations": {
+        "title": "Start Deals Export",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "start_talk_topic",
+      "title": "Start Talk Topic",
+      "description": "Asks the person to confirm in the app before it acts. Open, or post, a new Team Talk or Client Talk topic, a conversation in a named project, with its name and first message.",
+      "annotations": {
+        "title": "Start Talk Topic",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "start_target_audience_search",
+      "title": "Start Target Audience Search",
+      "description": "Asks the person to confirm in the app before it acts. Start, run or kick off one Target Audience search of a saved description; it uses the A.I. allowance and is asked first.",
+      "annotations": {
+        "title": "Start Target Audience Search",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "start_ticket_customer_change",
+      "title": "Start Ticket Customer Change",
+      "description": "Asks the person to confirm in the app before it acts. Start to move a support conversation to a different customer; a second step confirms the move.",
+      "annotations": {
+        "title": "Start Ticket Customer Change",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "start_timer",
       "title": "Start Timer",
       "description": "Asks the person to confirm in the app before it acts. Start a running timer now in the person's own name at their own rate (takes no rate), beside any already running.",
@@ -2416,6 +4180,42 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "switch_reminders",
+      "title": "Set Reminders On or Off",
+      "description": "Asks the person to confirm in the app before it acts. Switch reminders on or off: the person's panel section, a follow-up, an appointment, or calendar or account defaults.",
+      "annotations": {
+        "title": "Set Reminders On or Off",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "switch_review_site",
+      "title": "Set Review Site On or Off",
+      "description": "Asks the person to confirm in the app before it acts. Turn a review site on or off; turned off, clients are no longer offered its button and waiting requests for it stop.",
+      "annotations": {
+        "title": "Set Review Site On or Off",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "tag_talk_topics",
+      "title": "Tag Talk Topics",
+      "description": "Asks the person to confirm in the app before it acts. Add or remove the room's own tags on one or several Talk topics of a named project; a tag is never created.",
+      "annotations": {
+        "title": "Tag Talk Topics",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": false
       }
     },
@@ -2468,6 +4268,18 @@
       }
     },
     {
+      "name": "undo_found_business_rejection",
+      "title": "Undo Found Business Rejection",
+      "description": "Asks the person to confirm in the app before it acts. Bring back, or restore, businesses rejected by mistake in the same Target Audience search, as its Undo does.",
+      "annotations": {
+        "title": "Undo Found Business Rejection",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "undo_task_change",
       "title": "Undo Task Change",
       "description": "Asks the person to confirm in the app before it acts. Take back the person's latest change of a task, as its Undo does, unless someone changed it again since.",
@@ -2477,6 +4289,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "unfollow_deal",
+      "title": "Unfollow Deal",
+      "description": "Asks the person to confirm in the app before it acts. Stop the person asking following a deal, as its Stop Following does; everyone else keeps following it.",
+      "annotations": {
+        "title": "Unfollow Deal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2509,6 +4333,42 @@
       "description": "Asks the person to confirm in the app before it acts. Unlink a task's Start Date from the other task's Due Date it follows; the task keeps its dates.",
       "annotations": {
         "title": "Unlink Task Start Date",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "unlink_topic_record",
+      "title": "Unlink Talk Topic Record",
+      "description": "Asks the person to confirm in the app before it acts. Unlink, or remove, a linked task, file or invoice from a Talk topic of a named project; the record stays.",
+      "annotations": {
+        "title": "Unlink Talk Topic Record",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "unsubscribe_from_audience",
+      "title": "Unsubscribe from Audience",
+      "description": "Asks the person to confirm in the app before it acts. Unsubscribe someone who asked to come off an audience; they stay on it as unsubscribed, never removed.",
+      "annotations": {
+        "title": "Unsubscribe from Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_audience",
+      "title": "Update Audience",
+      "description": "Asks the person to confirm in the app before it acts. Rename an audience, change its WORLDs or the date its Drip Sequences count from; a date change re-times their emails.",
+      "annotations": {
+        "title": "Update Audience",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -2554,7 +4414,7 @@
     {
       "name": "update_deal",
       "title": "Update Deal",
-      "description": "Asks the person to confirm in the app before it acts. Edit a deal's details (title, value, expected close, contact, followers); only the fields you name.",
+      "description": "Asks the person to confirm in the app before it acts. Edit a deal's details (title, value, expected close, contact, followers, chance of winning); only the fields you name.",
       "annotations": {
         "title": "Update Deal",
         "readOnlyHint": false,
@@ -2564,11 +4424,35 @@
       }
     },
     {
+      "name": "update_deal_note",
+      "title": "Update Deal Note",
+      "description": "Asks the person to confirm in the app before it acts. Change the words of a note on a deal, as the note's Edit on the deal does. Who may read it is not touched.",
+      "annotations": {
+        "title": "Update Deal Note",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_document_draft",
       "title": "Update Draft Document",
-      "description": "Asks the person to confirm in the app before it acts. Replace a draft document's whole content with body; without body, it returns the content and changes nothing.",
+      "description": "Asks the person to confirm in the app before it acts. Replace a draft contract or document's whole content with body; without body, it returns the content, changing nothing.",
       "annotations": {
         "title": "Update Draft Document",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_document_template_text",
+      "title": "Update Document Template Text",
+      "description": "Asks the person to confirm in the app before it acts. Replace a document template's whole text with body; without body, it returns the text, changing nothing.",
+      "annotations": {
+        "title": "Update Document Template Text",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -2624,6 +4508,18 @@
       }
     },
     {
+      "name": "update_item",
+      "title": "Update Item",
+      "description": "Asks the person to confirm in the app before it acts. Change a saved item's fields, pricing options, discount or tax; only what you name. Invoiced lines keep their price.",
+      "annotations": {
+        "title": "Update Item",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_note",
       "title": "Update Note",
       "description": "Asks the person to confirm in the app before it acts. Change a note's message or title, as the note screen lets the person asking. Who can see it is not touched.",
@@ -2632,6 +4528,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_pipeline",
+      "title": "Update Pipeline",
+      "description": "Asks the person to confirm in the app before it acts. Rename a pipeline, change its description or currency, or add, rename, reorder or remove stages or set their likelihood.",
+      "annotations": {
+        "title": "Update Pipeline",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -2657,6 +4565,30 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_reminder",
+      "title": "Update Reminder",
+      "description": "Asks the person to confirm in the app before it acts. Change one reminder or email digest: the person's panel, a follow-up, an appointment, or calendar or account defaults.",
+      "annotations": {
+        "title": "Update Reminder",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_review_site",
+      "title": "Update Review Site",
+      "description": "Asks the person to confirm in the app before it acts. Change a review site's name, button text, type, listing, or the address its button points to; only the fields you name.",
+      "annotations": {
+        "title": "Update Review Site",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
       }
     },
     {
@@ -2732,6 +4664,18 @@
       }
     },
     {
+      "name": "update_ticket_note",
+      "title": "Update Support Ticket Note",
+      "description": "Asks the person to confirm in the app before it acts. Fix a typo or other words in a staff-only note on a support conversation; only a note the person or their Agent wrote.",
+      "annotations": {
+        "title": "Update Support Ticket Note",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_time_entry",
       "title": "Update Time Entry",
       "description": "Asks the person to confirm in the app before it acts. Correct one stretch of a timer by ID. A running stretch or one already on an invoice cannot be changed.",
@@ -2756,6 +4700,18 @@
       }
     },
     {
+      "name": "update_work_request",
+      "title": "Update Work Request",
+      "description": "Asks the person to confirm in the app before it acts. Change a work request's details, add or change its lines and Custom Fields while it is open or waiting for payment.",
+      "annotations": {
+        "title": "Update Work Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "use_skill",
       "title": "Use a Skill",
       "description": "Retrieves a published Skill by ID, including its saved instructions and related settings.",
@@ -2773,6 +4729,66 @@
       "description": "Asks the person to confirm in the app before it acts. Void a document so it can no longer be signed: its waiting signers are closed and everyone it asked is emailed.",
       "annotations": {
         "title": "Void Document",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "void_invoice",
+      "title": "Void Invoice",
+      "description": "Asks the person to confirm in the app before it acts. Void an open or partly paid invoice: payments reversed, credit returned, QuickBooks voided; nothing refunded or emailed.",
+      "annotations": {
+        "title": "Void Invoice",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "waive_invoice_late_fee",
+      "title": "Waive Collected Late Fee",
+      "description": "Asks the person to confirm in the app before it acts. Waive a late fee already collected on a paid invoice; nothing is refunded and the invoice is left overpaid by it.",
+      "annotations": {
+        "title": "Waive Collected Late Fee",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wake_talk_topic",
+      "title": "Reopen Snoozed Client Talk Topic",
+      "description": "Asks the person to confirm in the app before it acts. Wake, or unsnooze, a snoozed Client Talk conversation now, back to Open in the whole team's lists; nobody is notified.",
+      "annotations": {
+        "title": "Reopen Snoozed Client Talk Topic",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "widen_target_audience",
+      "title": "Create Wider Target Audience",
+      "description": "Asks the person to confirm in the app before it acts. Save a wider Target Audience description from a finished search: further out or a broader trade. Starts no search.",
+      "annotations": {
+        "title": "Create Wider Target Audience",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "withhold_review_answers",
+      "title": "Set Review Answers Hidden",
+      "description": "Asks the person to confirm in the app before it acts. Hide (withhold) clients' review answers from the public testimonials until they are published again.",
+      "annotations": {
+        "title": "Set Review Answers Hidden",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
