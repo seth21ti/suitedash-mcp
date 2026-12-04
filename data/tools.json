@@ -82,7 +82,7 @@
     {
       "name": "add_company_tag",
       "title": "Add Company Tag",
-      "description": "Asks the person to confirm in the app before it acts. Give a company one or more tags by name, keeping the tags it has; a tag the account lacks is made.",
+      "description": "Asks the person to confirm in the app before it acts. Give a company one or more tags (labels) by name, keeping the tags it has; a tag the account lacks is made.",
       "annotations": {
         "title": "Add Company Tag",
         "readOnlyHint": false,
@@ -94,7 +94,7 @@
     {
       "name": "add_contact_tag",
       "title": "Add Contact Tag",
-      "description": "Asks the person to confirm in the app before it acts. Give a contact one or more tags by name, keeping the tags it has; a tag the account lacks is made.",
+      "description": "Asks the person to confirm in the app before it acts. Give a contact one or more tags (labels) by name, keeping the tags it has; a tag the account lacks is made.",
       "annotations": {
         "title": "Add Contact Tag",
         "readOnlyHint": false,
@@ -692,6 +692,18 @@
       }
     },
     {
+      "name": "convert_staff_member",
+      "title": "Convert Staff Member",
+      "description": "Asks the person to confirm in the app before it acts. Move a colleague to another staff role, such as admin, as Convert To… does: any review is read first, then answered.",
+      "annotations": {
+        "title": "Convert Staff Member",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "convert_task_to_re_task",
       "title": "Convert Task to Contact RE: Task",
       "description": "Asks the person to confirm in the app before it acts. Make a task an RE: Task, a task related to a CRM contact or company: it is retitled \"RE: name:\" and leaves its project.",
@@ -752,6 +764,18 @@
       }
     },
     {
+      "name": "create_addon",
+      "title": "Create Add-on",
+      "description": "Asks the person to confirm in the app before it acts. Add an add-on: an extra clients can choose beside the Items and packages it is offered with, one-time or on a plan.",
+      "annotations": {
+        "title": "Create Add-on",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_audience",
       "title": "Create Audience",
       "description": "Asks the person to confirm in the app before it acts. Create an empty marketing audience with a name, or the audience one of the account's circles keeps. Emails nobody.",
@@ -764,13 +788,37 @@
       }
     },
     {
+      "name": "create_category",
+      "title": "Create Category",
+      "description": "Asks the person to confirm in the app before it acts. Add a category of one kind: deal, company, event, expense, task status, project status and the rest.",
+      "annotations": {
+        "title": "Create Category",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_circle",
       "title": "Create Circle",
-      "description": "Create a circle with a name, an optional description and an optional color. It starts with no members.",
+      "description": "Asks the person to confirm in the app before it acts. Create a circle: its name, color, first members, who joins it by default and a synced marketing audience.",
       "annotations": {
         "title": "Create Circle",
         "readOnlyHint": false,
-        "destructiveHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_community_space",
+      "title": "Create Community Space",
+      "description": "Asks the person to confirm in the app before it acts. Add a space to a community, seen by its members, a private list or the public. It tells nobody.",
+      "annotations": {
+        "title": "Create Community Space",
+        "readOnlyHint": false,
+        "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -802,9 +850,21 @@
     {
       "name": "create_custom_field",
       "title": "Create Custom Field",
-      "description": "Asks the person to confirm in the app before it acts. Add a custom field to a kind of record, with its type and, for a choice field, its options, as the screen does.",
+      "description": "Asks the person to confirm in the app before it acts. Add a custom field of any type to a kind of record, with its options and settings, as the screen does.",
       "annotations": {
         "title": "Create Custom Field",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_custom_field_category",
+      "title": "Create Custom Field Category",
+      "description": "Asks the person to confirm in the app before it acts. Add a category that groups the custom fields of contacts and companies.",
+      "annotations": {
+        "title": "Create Custom Field Category",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -848,6 +908,30 @@
       }
     },
     {
+      "name": "create_email_cannon",
+      "title": "Create Email Cannon",
+      "description": "Asks the person to confirm in the app before it acts. Create an Email Cannon, a reusable email automations send, as a draft or ready for automations. Sends nothing.",
+      "annotations": {
+        "title": "Create Email Cannon",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_email_template",
+      "title": "Create Email Template",
+      "description": "Asks the person to confirm in the app before it acts. Create an email template: a starting design for campaigns or Email Cannons. Sends nothing.",
+      "annotations": {
+        "title": "Create Email Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_estimate",
       "title": "Create Draft Estimate",
       "description": "Draft an estimate: a quote, not a bill. It is never sent.",
@@ -872,6 +956,30 @@
       }
     },
     {
+      "name": "create_expense_generator",
+      "title": "Create Recurring Expense",
+      "description": "Asks the person to confirm in the app before it acts. Record a recurring expense: its amount, lines, client and project to bill, and how often it repeats from a start date.",
+      "annotations": {
+        "title": "Create Recurring Expense",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_flow_cannon",
+      "title": "Create FLOW Cannon",
+      "description": "Asks the person to confirm in the app before it acts. Create a FLOW Cannon: a reusable email giving each recipient their own link to FLOWs. Sends nothing.",
+      "annotations": {
+        "title": "Create FLOW Cannon",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_follow_up",
       "title": "Create Follow-Up",
       "description": "Asks the person to confirm in the app before it acts. Set a follow-up with a contact, as Add Follow-Up does; on their calendar, it can email them.",
@@ -886,9 +994,21 @@
     {
       "name": "create_form",
       "title": "Create Form",
-      "description": "Asks the person to confirm in the app before it acts. Create a form with its type, questions and on-submit steps, active at once; the answer gives its link to send.",
+      "description": "Asks the person to confirm in the app before it acts. Create a form of any type with its questions, rules, settings and on-submit steps, active at once, with its link.",
       "annotations": {
         "title": "Create Form",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_form_cannon",
+      "title": "Create Form Cannon",
+      "description": "Asks the person to confirm in the app before it acts. Create a Form Cannon: a reusable email giving each recipient their own link to forms. Sends nothing.",
+      "annotations": {
+        "title": "Create Form Cannon",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -910,7 +1030,7 @@
     {
       "name": "create_item",
       "title": "Create Item",
-      "description": "Asks the person to confirm in the app before it acts. Add a one-time item to the account's catalog, offered by every invoice and estimate picker.",
+      "description": "Asks the person to confirm in the app before it acts. Add an Item, a tax or a discount to the account's catalog, offered by every invoice and estimate picker.",
       "annotations": {
         "title": "Create Item",
         "readOnlyHint": false,
@@ -929,6 +1049,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_package",
+      "title": "Create Package",
+      "description": "Asks the person to confirm in the app before it acts. Add a package: Items and add-ons sold together at one price, one-time or on a subscription plan.",
+      "annotations": {
+        "title": "Create Package",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     },
     {
@@ -958,13 +1090,13 @@
     {
       "name": "create_project_generator",
       "title": "Create Project Generator",
-      "description": "Asks the person to confirm in the app before it acts. Create a project generator, optionally with the task list its projects start with. It never sets a recurring schedule.",
+      "description": "Asks the person to confirm in the app before it acts. Create a project generator: projects it makes on demand or on a schedule, with tasks, folders, people and automations.",
       "annotations": {
         "title": "Create Project Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
-        "openWorldHint": false
+        "openWorldHint": true
       }
     },
     {
@@ -975,6 +1107,30 @@
         "title": "Create Draft Proposal",
         "readOnlyHint": false,
         "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_recurring_task",
+      "title": "Create Recurring Task",
+      "description": "Asks the person to confirm in the app before it acts. Raise a new task that repeats every so often (daily, weekly, monthly or yearly) with a new task's inputs.",
+      "annotations": {
+        "title": "Create Recurring Task",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_sales_dashboard",
+      "title": "Create Sales Room Generator",
+      "description": "Asks the person to confirm in the app before it acts. Add a draft Sales Room Generator with its pages, its On Generation delivery and who is told when a room is viewed.",
+      "annotations": {
+        "title": "Create Sales Room Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1016,11 +1172,59 @@
       }
     },
     {
+      "name": "create_task_template",
+      "title": "Create Task Template",
+      "description": "Asks the person to confirm in the app before it acts. Create a Task Template: reusable phases and tasks a project or project generator starts with.",
+      "annotations": {
+        "title": "Create Task Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_team",
       "title": "Create Team",
-      "description": "Asks the person to confirm in the app before it acts. Create a team with a name, an optional description, and optional members identified by staff user ID.",
+      "description": "Asks the person to confirm in the app before it acts. Create a team with a name, an optional description, color and team chat, and members by staff user ID.",
       "annotations": {
         "title": "Create Team",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_watch",
+      "title": "Create Watch",
+      "description": "Asks the person to confirm in the app before it acts. Set up a watch: each time a chosen moment happens, an Agent does what the person said, as them.",
+      "annotations": {
+        "title": "Create Watch",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_webhook_endpoint",
+      "title": "Create Webhook Endpoint",
+      "description": "Asks the person to confirm in the app before it acts. Add an outside web address the account posts its billing and project events to. Saving it sends nothing.",
+      "annotations": {
+        "title": "Create Webhook Endpoint",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_webhook_payload_template",
+      "title": "Create Webhook Payload Template",
+      "description": "Asks the person to confirm in the app before it acts. Add a webhook payload template: the contact, company and custom fields an Automation's webhook step posts.",
+      "annotations": {
+        "title": "Create Webhook Payload Template",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -3056,6 +3260,18 @@
       }
     },
     {
+      "name": "record_watch_ask",
+      "title": "Log Watch Request",
+      "description": "Log a watch the person asked for that no moment can express yet, and get the closest moments to offer instead.",
+      "annotations": {
+        "title": "Log Watch Request",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "reject_found_businesses",
       "title": "Set Found Businesses Rejected",
       "description": "Asks the person to confirm in the app before it acts. Turn down businesses a Target Audience search found, so later searches of the same description leave them out.",
@@ -3358,7 +3574,7 @@
     {
       "name": "resend_document",
       "title": "Resend Document for Signature",
-      "description": "Asks the person to confirm in the app before it acts. Resend a document out for signature: everyone still asked to sign is emailed again.",
+      "description": "Asks the person to confirm in the app before it acts. Resend a contract or other document out for signature: everyone still asked to sign is emailed again.",
       "annotations": {
         "title": "Resend Document for Signature",
         "readOnlyHint": false,
@@ -3437,6 +3653,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "restore_held_access",
+      "title": "Resume Held Access",
+      "description": "Asks the person to confirm in the app before it acts. Give back what a contact's or company's lowered or downgraded role kept on hold, once its role reaches it again.",
+      "annotations": {
+        "title": "Resume Held Access",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     },
     {
@@ -3545,6 +3773,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "retry_role_change_steps",
+      "title": "Retry Role Change Steps",
+      "description": "Asks the person to confirm in the app before it acts. Run again the steps a contact's or company's role change owes that failed or stalled, as Retry in Profile History does.",
+      "annotations": {
+        "title": "Retry Role Change Steps",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     },
     {
@@ -3752,6 +3992,18 @@
       }
     },
     {
+      "name": "save_report",
+      "title": "Create Report",
+      "description": "Asks the person to confirm in the app before it acts. Save a Sales Pipeline or Sales by Target report with its choices to My Reports, shared with roles, colleagues or teams.",
+      "annotations": {
+        "title": "Create Report",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "save_target_audience",
       "title": "Create Target Audience",
       "description": "Asks the person to confirm in the app before it acts. Save, or keep, a Target Audience description the person agreed with, from its reading; it is asked first.",
@@ -3898,7 +4150,7 @@
     {
       "name": "set_contact_salespeople",
       "title": "Set Contact Salespeople",
-      "description": "Asks the person to confirm in the app before it acts. Set a contact's primary salesperson and the salespeople it is shared with, or unassign it, as the contact page does.",
+      "description": "Asks the person to confirm in the app before it acts. Set a contact's primary salesperson and the other salespeople (sales reps) it is shared with, or unassign them.",
       "annotations": {
         "title": "Set Contact Salespeople",
         "readOnlyHint": false,
