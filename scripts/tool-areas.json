@@ -1,19 +1,31 @@
 {
   "comment": "Groups tools into areas for TOOLS.md. names pins one tool to an area; otherwise the first entry in areas whose pattern matches the tool name wins, so that list is in matching order. A tool nothing matches goes under Other. display is the order the areas appear in TOOLS.md.",
-  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
+  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Courses", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
   "names": {
     "request_client_approval": "Talk",
     "apply_auto_template": "CRM",
     "read_automations": "Checklists and flows",
     "link_text_number_to_contact": "Messaging",
     "remove_branding_template": "Branding",
-    "save_report": "Reports"
+    "save_report": "Reports",
+    "build_from_list": "Checklists and flows",
+    "create_automation": "Checklists and flows",
+    "create_schedule": "Checklists and flows",
+    "create_accumulating_generator": "Invoicing and payments",
+    "create_recurring_generator": "Invoicing and payments",
+    "create_file_request": "Documents and signatures",
+    "create_folder_generator": "Documents and signatures",
+    "create_landing_page": "Marketing",
+    "create_meeting_generator": "Appointments and reminders",
+    "set_start_page": "Portal pages and dashboards",
+    "create_tag": "Account settings"
   },
   "areas": [
     { "area": "Reports", "patterns": ["^run_.*_report$"] },
     { "area": "Support", "patterns": ["ticket", "held_mail"] },
     { "area": "Documents and signatures", "patterns": ["document", "signing_identit", "template_signers"] },
     { "area": "Marketing", "patterns": ["audience", "campaign", "email_cannon", "drip", "found_business", "email_template"] },
+    { "area": "Courses", "patterns": ["lms", "course"] },
     { "area": "Quizzes", "patterns": ["quiz"] },
     { "area": "Checklists and flows", "patterns": ["checklist", "flow"] },
     { "area": "Skills", "patterns": ["skill"] },
