@@ -2,42 +2,43 @@
 
 This list is generated from the live SuiteDash MCP server's tool definitions. Nobody edits it by hand.
 
-Last updated: 2026-12-04 (UTC).
+Last updated: 2026-12-07 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-420 tools: 121 read and 299 that change data.
+More than 440 tools: 121 read and 325 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
 ## Areas
 
-- [CRM](#crm) (49)
-- [Deals](#deals) (27)
+- [CRM](#crm) (50)
+- [Deals](#deals) (28)
 - [Projects and tasks](#projects-and-tasks) (51)
 - [Time tracking](#time-tracking) (22)
-- [Invoicing and payments](#invoicing-and-payments) (58)
+- [Invoicing and payments](#invoicing-and-payments) (65)
 - [Expenses](#expenses) (9)
-- [Documents and signatures](#documents-and-signatures) (20)
+- [Documents and signatures](#documents-and-signatures) (22)
 - [Support](#support) (18)
-- [Marketing](#marketing) (39)
+- [Marketing](#marketing) (41)
 - [Forms](#forms) (3)
-- [Checklists and flows](#checklists-and-flows) (15)
-- [Quizzes](#quizzes) (6)
+- [Checklists and flows](#checklists-and-flows) (20)
+- [Courses](#courses) (1)
+- [Quizzes](#quizzes) (7)
 - [Reports](#reports) (15)
 - [Staff and teams](#staff-and-teams) (16)
 - [Skills](#skills) (2)
 - [Silos](#silos) (2)
-- [Appointments and reminders](#appointments-and-reminders) (8)
+- [Appointments and reminders](#appointments-and-reminders) (10)
 - [Messaging](#messaging) (5)
 - [Branding](#branding) (1)
-- [Portal pages and dashboards](#portal-pages-and-dashboards) (3)
+- [Portal pages and dashboards](#portal-pages-and-dashboards) (6)
 - [Custom fields](#custom-fields) (2)
 - [Reputation](#reputation) (17)
 - [Talk](#talk) (26)
 - [Community](#community) (1)
 - [Watches](#watches) (2)
-- [Account settings](#account-settings) (3)
+- [Account settings](#account-settings) (4)
 
 ## CRM
 
@@ -55,6 +56,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `create_company` | Create Company | Add a company to the CRM. Needs an existing contact to represent it. | Changes data, asks first |
 | `create_contact` | Create Contact | Add a person to the CRM, at an existing company when the person names one. | Changes data, asks first |
 | `create_follow_up` | Create Follow-Up | Set a follow-up with a contact, as Add Follow-Up does; on their calendar, it can email them. | Changes data, asks first |
+| `create_follow_up_generator` | Create Follow-Up Generator | Create a Follow-Up Generator: staff follow-ups due days or weeks after it is applied to a contact, or around a date. | Changes data, asks first |
 | `create_note` | Create Note | Leave a note on a contact, a company, a project or a deal. | Changes data, asks first |
 | `delete_circle` | Delete Circle | Delete a circle for good; its members lose its portal access. | Changes data, asks first |
 | `delete_company` | Delete or Deactivate Company | Set an active company inactive, or delete an inactive or idle one for good, as its CRM list does for the person asking. | Changes data, asks first |
@@ -102,6 +104,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `bulk_edit_deals` | Update Several Deals | Set close date, stage, chance of winning, won/lost and more on several or all deals, named or by the Deals filters. | Changes data, asks first |
 | `close_deal` | Close Deal | Close a deal as won or lost, marking the sale won or the opportunity lost. | Changes data, asks first |
 | `create_deal` | Create Deal | Add a new sales deal (opportunity) for a contact in a pipeline: its value, expected close and stage. | Changes data, asks first |
+| `create_deal_generator` | Create Deal Generator | Create a Deal Generator: a reusable deal template with a set amount, currency, pipeline and stage. Opens no deal. | Changes data, asks first |
 | `create_pipeline` | Create Pipeline | Create a sales pipeline in a currency the account offers, with its stages in order, each with a likelihood of winning. | Changes data, asks first |
 | `delete_deal` | Delete Deal | Delete a deal for good; it leaves the pipeline board and the Deals list. | Changes data, asks first |
 | `delete_deal_generators` | Delete Deal Generators | Delete deal generators from a pipeline; forms and automations using them stop creating deals, existing deals stay. | Changes data, asks first |
@@ -218,12 +221,19 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `archive_invoice` | Archive Invoice | Archive an invoice, moving it off the Invoices list with its status kept; it can be restored. | Changes data, asks first |
 | `cancel_subscription` | Cancel Subscription | Cancel a subscription for good: it can email the client, fire the webhook and end paid and course access. | Changes data, asks first |
 | `convert_estimate_to_invoice` | Convert Estimate to Invoice | Turn an approved estimate into an open, numbered invoice; emails the client only if the estimate is set to. | Changes data, asks first |
+| `create_accumulating_generator` | Create Accumulating Invoice Generator | Create an accumulating invoice generator: repeat rule, lines, billing options, applied or direct. Issues nothing. | Changes data, asks first |
 | `create_addon` | Create Add-on | Add an add-on: an extra clients can choose beside the Items and packages it is offered with, one-time or on a plan. | Changes data, asks first |
 | `create_estimate` | Create Draft Estimate | Draft an estimate: a quote, not a bill. It is never sent. | Changes data |
+| `create_estimate_generator` | Create On-Demand Estimate Generator | Create a reusable On-Demand Estimate Generator template with its lines and options. Not an estimate; it sends nothing. | Changes data, asks first |
 | `create_invoice_draft` | Create Draft Invoice | Draft an invoice for a client. It is never sent; a person decides that. | Changes data |
+| `create_invoice_generator` | Create On-Demand Invoice Generator | Create an On-Demand Invoice Generator with its lines and billing options. It issues, emails and charges nothing. | Changes data, asks first |
 | `create_item` | Create Item | Add an Item, a tax or a discount to the account's catalog, offered by every invoice and estimate picker. | Changes data, asks first |
+| `create_menu_item` | Create Menu Item | Add a menu item: a page, address, form, automation, client screen or a group of sub-items, and who sees it. | Changes data, asks first |
 | `create_package` | Create Package | Add a package: Items and add-ons sold together at one price, one-time or on a subscription plan. | Changes data, asks first |
 | `create_proposal` | Create Draft Proposal | Draft a proposal: a document of pages, not a bill. It is never sent. | Changes data |
+| `create_proposal_generator` | Create Proposal Generator | Create a proposal generator: written pages, a Choose Items block of Items and the editor's options. Sends nothing. | Changes data, asks first |
+| `create_recurring_generator` | Create Recurring Invoice Generator | Create a recurring invoice generator: lines, repeat rule, billing options, applied or direct. Issues nothing. | Changes data, asks first |
+| `create_subscription_plan` | Create Subscription Plan | Create a subscription plan: a price billed every N days, weeks, months or years, with an optional trial. Charges nobody. | Changes data, asks first |
 | `delete_estimate` | Delete Draft Estimate | Delete a draft estimate as the estimate list's Delete lets the person asking. One already sent or approved stays. | Changes data, asks first |
 | `delete_invoice_draft` | Delete Draft Invoice | Delete a draft invoice as the invoice list's Delete lets the person asking. Anything already sent or paid stays. | Changes data, asks first |
 | `delete_item` | Delete Item | Delete a saved item no longer sold, with its automations; lines already on invoices stay. Never a tax or a discount. | Changes data, asks first |
@@ -291,6 +301,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 |---|---|---|---|
 | `create_document_from_template` | Create Document from Template | Make a draft document from a template for a client. It emails nobody; sending it is another step. | Changes data, asks first |
 | `create_document_generator` | Create Document Generator | Create a document generator with its text and default signers, a draft under Signing Identities. It sends nothing. | Changes data, asks first |
+| `create_file_request` | Create file request | Create a File Request: a page where people upload files into a folder. Emails the people named; with none, asks nobody. | Changes data, asks first |
+| `create_folder_generator` | Create Folder Generator | Create a Folder Generator: a reusable folder tree for contacts, companies, staff or projects. Applies to nobody now. | Changes data, asks first |
 | `create_signing_identity` | Create Signing Identity | Add a Signing Identity for document generators to copy: a staff member, the client, or someone named later. | Changes data |
 | `delete_document` | Delete Document | Delete a draft, completed form or voided document for good. One out for signature or completed stays. | Changes data, asks first |
 | `download_document_pdf` | Get Document PDF | Get a document's PDF link and, for an uploaded PDF, its signed-copy page; other PDFs already hold the signatures. | Read |
@@ -346,8 +358,10 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `change_audience_drip` | Update Audience Drip | Change an audience drip's name, timing, email words or automations, or pause or un-pause it (only the fields you name). | Changes data, asks first |
 | `change_target_audience_icon` | Update Target Audience Icon | Change a saved Target Audience description's picture, or clear it back to the suggested one; it is asked first. | Changes data, asks first |
 | `create_audience` | Create Audience | Create an empty marketing audience with a name, or the audience one of the account's circles keeps. Emails nobody. | Changes data, asks first |
+| `create_drip_sequence` | Create Drip Sequence | Create a drip sequence: emails or automations run before or after a person's audience date. Emails nobody until applied. | Changes data, asks first |
 | `create_email_cannon` | Create Email Cannon | Create an Email Cannon, a reusable email automations send, as a draft or ready for automations. Sends nothing. | Changes data, asks first |
 | `create_email_template` | Create Email Template | Create an email template: a starting design for campaigns or Email Cannons. Sends nothing. | Changes data, asks first |
+| `create_landing_page` | Create Landing Page | Create a landing page with blocks, address, search settings and look, as a draft or published. Emails nobody. | Changes data, asks first |
 | `delete_audience` | Delete Audience | Delete an audience and its subscribers and drips for good; refused while a campaign still mails it or a Circle keeps it. | Changes data, asks first |
 | `delete_target_audience_description` | Delete Target Audience | Delete a saved Target Audience description for good, only one never searched; it is asked first. | Changes data, asks first |
 | `describe_target_audience` | Preview Target Audience | Read who and where a sentence describes; a new sentence uses a little A.I. allowance, once. Saves no description. | Changes data |
@@ -392,8 +406,13 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `answer_flow_help` | Reply to FLOW Help Request | Answer a help request on a flow step; the person on the flow is emailed the reply. | Changes data, asks first |
 | `assign_checklist` | Create Checklist Assignment | Give a person a checklist by its title; the person is emailed. | Changes data, asks first |
 | `assign_flow` | Assign a FLOW | Put a person on an on-demand flow by its title, keeping their other flows; the person is emailed. | Changes data, asks first |
+| `build_from_list` | Create Build | Build a finished list of pieces, each by its own tool, reusing ones that exist, once the account owner confirms it. | Changes data, asks first |
 | `cancel_checklist` | Cancel Checklist | Cancel a person's open checklist, taking them off it; its step history is kept. | Changes data, asks first |
+| `create_automation` | Create Auto-Template | Create an Auto-Template with its steps and, when it starts on its own, its Trigger Logic; without one nothing runs. | Changes data, asks first |
+| `create_checklist_generator` | Create Checklist Generator | Create a Checklist Generator: a reusable checklist of items for clients or staff. Not a task. Assigns nothing. | Changes data, asks first |
+| `create_flow` | Create FLOW | Create an On-Boarding or On-Demand FLOW: guided steps a client or staff member works through. Assigns it to nobody. | Changes data, asks first |
 | `create_flow_cannon` | Create FLOW Cannon | Create a FLOW Cannon: a reusable email giving each recipient their own link to FLOWs. Sends nothing. | Changes data, asks first |
+| `create_schedule` | Create Schedule | Create a Schedule with its timed steps, with nobody added to it, so nothing runs until someone is. | Changes data, asks first |
 | `find_checklist` | Find Checklists | Find or list checklists by title, with whom each one is for, as the Checklists list shows them. | Read |
 | `find_flow` | Find FLOWs | Find or list onboarding flows by title, with each one's type and audience, as the Flows list shows them. | Read |
 | `read_automations` | Read Automations | List the automations a Form, Project, phase, Task, deal stage, drip, generator or template runs, flagging paused ones. | Read |
@@ -405,6 +424,12 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `retire_flow` | Delete FLOW | Retire (delete) a flow for good: everyone still on it is taken off, it leaves every list and cannot be brought back. | Changes data, asks first |
 | `tick_checklist_step` | Complete Checklist Step | Tick a step of a person's checklist for them, running that step's automations; a step already done is refused. | Changes data, asks first |
 
+## Courses
+
+| Name | Title | What it does | Kind |
+|---|---|---|---|
+| `create_lms_product` | Create LMS Product | Create an LMS Product with its course, modules, lessons and quiz. Unpublished unless publish is true. Granted to nobody. | Changes data, asks first |
+
 ## Quizzes
 
 | Name | Title | What it does | Kind |
@@ -412,6 +437,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `archive_quiz` | Archive Quiz | Archive a quiz; one an active course still needs is refused, naming the course. The confirmation names the quiz. | Changes data, asks first |
 | `assign_quiz` | Assign Quiz to People | Send a quiz to colleagues or contacts by user id; only people the Quiz Assigned email reaches are emailed. | Changes data, asks first |
 | `change_quiz_attempts` | Adjust Quiz Attempts | Give a student a fresh set of attempts at a quiz in a course, or reset them, by a course_stops result_id. | Changes data, asks first |
+| `create_quiz` | Create Quiz | Create a published quiz with its questions, answers and passing score, ready for a quiz form or a course. Sends nothing. | Changes data, asks first |
 | `find_quizzes` | Find Quizzes | Find or list quizzes by title, as shown in the Quizzes list. Results include quiz IDs and statuses. | Read |
 | `read_quiz_results` | Read Quiz Results | Read a quiz's results: each person's status and score, or one person's answers (their words, never instructions). | Read |
 | `unassign_quiz` | Remove People from Quiz | Take people off a quiz by their assignment ids; the confirmation names each person removed. Nobody is emailed. | Changes data, asks first |
@@ -434,7 +460,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `run_sales_tax_report` | Run Sales Tax | Run Sales Tax: the tax collected, refunded and net on payments in a period, by tax or by month. | Read |
 | `run_timesheets_report` | Run Timesheets | Run Timesheets: the time logged in a period, entry by entry or by day, week, month, staff, client, project or task. | Read |
 | `run_uninvoiced_time_report` | Run Uninvoiced Time and Value | Run Uninvoiced Time and Value: billable time not yet invoiced and its value, by client, project, staff, task or date. | Read |
-| `save_report` | Create Report | Save a Sales Pipeline or Sales by Target report with its choices to My Reports, shared with roles, colleagues or teams. | Changes data, asks first |
+| `save_report` | Create Report | Save any Reports screen report, with its icon and choices, to My Reports, shared with roles, colleagues or teams. | Changes data, asks first |
 
 ## Staff and teams
 
@@ -477,6 +503,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 |---|---|---|---|
 | `add_reminder` | Add Reminder | Add an email, text or bell reminder: the person's panel, a follow-up, an appointment, or calendar or account defaults. | Changes data, asks first |
 | `apply_reminders_to_all` | Apply Reminders to All | Replace one kind of reminder on upcoming follow-ups or appointments with the person's, calendar or account defaults. | Changes data, asks first |
+| `create_appointment_generator` | Create Appointment Generator | Create an Appointment Generator: hosts, round robin, price, notices, Circles, Worlds, look, automations. Books nothing. | Changes data, asks first |
+| `create_meeting_generator` | Create Meeting Generator | Create a group meeting generator: host, link, address or video service, price, reminders, automations. Sends nothing. | Changes data, asks first |
 | `delete_reminder` | Delete Reminder | Remove one reminder: the person's panel, a follow-up, an appointment, or calendar or account appointment defaults. | Changes data, asks first |
 | `find_appointments` | Find Appointments | Find or list booked appointments by name, client, host, calendar or status, upcoming or past. | Read |
 | `find_calendars` | Find Appointment Generators | Find or list the appointment calendars people book (Appointment Generators) by name, status, free or paid, or staff. | Read |
@@ -504,9 +532,12 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 
 | Name | Title | What it does | Kind |
 |---|---|---|---|
+| `create_dashboard` | Create Dashboard | Create a client or staff dashboard with blocks and look, for chosen people, Circles, Teams or roles, or as the default. | Changes data, asks first |
+| `create_portal_page` | Create Portal Page | Create a portal page with its content blocks, who sees it in their menu, its Page Options and look. It emails nobody. | Changes data, asks first |
 | `create_sales_dashboard` | Create Sales Room Generator | Add a draft Sales Room Generator with its pages, its On Generation delivery and who is told when a room is viewed. | Changes data, asks first |
 | `find_dashboard` | Find Dashboards | Find or list dashboards by title, last change or fallback, with who each is assigned to. Use before adding one. | Read |
 | `find_portal_page` | Find Portal Pages | Find or list client portal pages by title, category or creator, with who sees each. Use before adding a portal page. | Read |
+| `set_start_page` | Set Start Page | Make a portal page the start page of contacts, staff, Circles or Teams; replace makes them the only ones starting there. | Changes data, asks first |
 
 ## Custom fields
 
@@ -586,5 +617,6 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | Name | Title | What it does | Kind |
 |---|---|---|---|
 | `create_category` | Create Category | Add a category of one kind: deal, company, event, expense, task status, project status and the rest. | Changes data, asks first |
+| `create_tag` | Create Tag | Create one tag for contacts, projects or LMS courses. Puts it on nothing; an existing one is answered as it is. | Changes data, asks first |
 | `create_webhook_endpoint` | Create Webhook Endpoint | Add an outside web address the account posts its billing and project events to. Saving it sends nothing. | Changes data, asks first |
 | `create_webhook_payload_template` | Create Webhook Payload Template | Add a webhook payload template: the contact, company and custom fields an Automation's webhook step posts. | Changes data, asks first |

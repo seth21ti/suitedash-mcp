@@ -524,6 +524,18 @@
       }
     },
     {
+      "name": "build_from_list",
+      "title": "Create Build",
+      "description": "Asks the person to confirm in the app before it acts. Build a finished list of pieces, each by its own tool, reusing ones that exist, once the account owner confirms it.",
+      "annotations": {
+        "title": "Create Build",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "bulk_delete_deals",
       "title": "Delete Several Deals",
       "description": "Asks the person to confirm in the app before it acts. Delete several or all deals at once, named or matching the Deals list's filters; they leave every board and list.",
@@ -764,11 +776,35 @@
       }
     },
     {
+      "name": "create_accumulating_generator",
+      "title": "Create Accumulating Invoice Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create an accumulating invoice generator: repeat rule, lines, billing options, applied or direct. Issues nothing.",
+      "annotations": {
+        "title": "Create Accumulating Invoice Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_addon",
       "title": "Create Add-on",
       "description": "Asks the person to confirm in the app before it acts. Add an add-on: an extra clients can choose beside the Items and packages it is offered with, one-time or on a plan.",
       "annotations": {
         "title": "Create Add-on",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_appointment_generator",
+      "title": "Create Appointment Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create an Appointment Generator: hosts, round robin, price, notices, Circles, Worlds, look, automations. Books nothing.",
+      "annotations": {
+        "title": "Create Appointment Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -788,11 +824,35 @@
       }
     },
     {
+      "name": "create_automation",
+      "title": "Create Auto-Template",
+      "description": "Asks the person to confirm in the app before it acts. Create an Auto-Template with its steps and, when it starts on its own, its Trigger Logic; without one nothing runs.",
+      "annotations": {
+        "title": "Create Auto-Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_category",
       "title": "Create Category",
       "description": "Asks the person to confirm in the app before it acts. Add a category of one kind: deal, company, event, expense, task status, project status and the rest.",
       "annotations": {
         "title": "Create Category",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_checklist_generator",
+      "title": "Create Checklist Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a Checklist Generator: a reusable checklist of items for clients or staff. Not a task. Assigns nothing.",
+      "annotations": {
+        "title": "Create Checklist Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -872,6 +932,18 @@
       }
     },
     {
+      "name": "create_dashboard",
+      "title": "Create Dashboard",
+      "description": "Asks the person to confirm in the app before it acts. Create a client or staff dashboard with blocks and look, for chosen people, Circles, Teams or roles, or as the default.",
+      "annotations": {
+        "title": "Create Dashboard",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_deal",
       "title": "Create Deal",
       "description": "Asks the person to confirm in the app before it acts. Add a new sales deal (opportunity) for a contact in a pipeline: its value, expected close and stage.",
@@ -881,6 +953,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_deal_generator",
+      "title": "Create Deal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a Deal Generator: a reusable deal template with a set amount, currency, pipeline and stage. Opens no deal.",
+      "annotations": {
+        "title": "Create Deal Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     },
     {
@@ -901,6 +985,18 @@
       "description": "Asks the person to confirm in the app before it acts. Create a document generator with its text and default signers, a draft under Signing Identities. It sends nothing.",
       "annotations": {
         "title": "Create Document Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_drip_sequence",
+      "title": "Create Drip Sequence",
+      "description": "Asks the person to confirm in the app before it acts. Create a drip sequence: emails or automations run before or after a person's audience date. Emails nobody until applied.",
+      "annotations": {
+        "title": "Create Drip Sequence",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -944,6 +1040,18 @@
       }
     },
     {
+      "name": "create_estimate_generator",
+      "title": "Create On-Demand Estimate Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a reusable On-Demand Estimate Generator template with its lines and options. Not an estimate; it sends nothing.",
+      "annotations": {
+        "title": "Create On-Demand Estimate Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_expense",
       "title": "Create Expense",
       "description": "Record a one-time expense: what it was, its amount, currency, date and lines, and a client and project to bill it to.",
@@ -968,11 +1076,47 @@
       }
     },
     {
+      "name": "create_file_request",
+      "title": "Create file request",
+      "description": "Asks the person to confirm in the app before it acts. Create a File Request: a page where people upload files into a folder. Emails the people named; with none, asks nobody.",
+      "annotations": {
+        "title": "Create file request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_flow",
+      "title": "Create FLOW",
+      "description": "Asks the person to confirm in the app before it acts. Create an On-Boarding or On-Demand FLOW: guided steps a client or staff member works through. Assigns it to nobody.",
+      "annotations": {
+        "title": "Create FLOW",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_flow_cannon",
       "title": "Create FLOW Cannon",
       "description": "Asks the person to confirm in the app before it acts. Create a FLOW Cannon: a reusable email giving each recipient their own link to FLOWs. Sends nothing.",
       "annotations": {
         "title": "Create FLOW Cannon",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_folder_generator",
+      "title": "Create Folder Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a Folder Generator: a reusable folder tree for contacts, companies, staff or projects. Applies to nobody now.",
+      "annotations": {
+        "title": "Create Folder Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -989,6 +1133,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_follow_up_generator",
+      "title": "Create Follow-Up Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a Follow-Up Generator: staff follow-ups due days or weeks after it is applied to a contact, or around a date.",
+      "annotations": {
+        "title": "Create Follow-Up Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     },
     {
@@ -1028,11 +1184,71 @@
       }
     },
     {
+      "name": "create_invoice_generator",
+      "title": "Create On-Demand Invoice Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create an On-Demand Invoice Generator with its lines and billing options. It issues, emails and charges nothing.",
+      "annotations": {
+        "title": "Create On-Demand Invoice Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_item",
       "title": "Create Item",
       "description": "Asks the person to confirm in the app before it acts. Add an Item, a tax or a discount to the account's catalog, offered by every invoice and estimate picker.",
       "annotations": {
         "title": "Create Item",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_landing_page",
+      "title": "Create Landing Page",
+      "description": "Asks the person to confirm in the app before it acts. Create a landing page with blocks, address, search settings and look, as a draft or published. Emails nobody.",
+      "annotations": {
+        "title": "Create Landing Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_lms_product",
+      "title": "Create LMS Product",
+      "description": "Asks the person to confirm in the app before it acts. Create an LMS Product with its course, modules, lessons and quiz. Unpublished unless publish is true. Granted to nobody.",
+      "annotations": {
+        "title": "Create LMS Product",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_meeting_generator",
+      "title": "Create Meeting Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a group meeting generator: host, link, address or video service, price, reminders, automations. Sends nothing.",
+      "annotations": {
+        "title": "Create Meeting Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_menu_item",
+      "title": "Create Menu Item",
+      "description": "Asks the person to confirm in the app before it acts. Add a menu item: a page, address, form, automation, client screen or a group of sub-items, and who sees it.",
+      "annotations": {
+        "title": "Create Menu Item",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -1076,6 +1292,18 @@
       }
     },
     {
+      "name": "create_portal_page",
+      "title": "Create Portal Page",
+      "description": "Asks the person to confirm in the app before it acts. Create a portal page with its content blocks, who sees it in their menu, its Page Options and look. It emails nobody.",
+      "annotations": {
+        "title": "Create Portal Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_project",
       "title": "Create Project",
       "description": "Asks the person to confirm in the app before it acts. Start a project for a client. Dates are written the way this account writes them.",
@@ -1112,6 +1340,42 @@
       }
     },
     {
+      "name": "create_proposal_generator",
+      "title": "Create Proposal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a proposal generator: written pages, a Choose Items block of Items and the editor's options. Sends nothing.",
+      "annotations": {
+        "title": "Create Proposal Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_quiz",
+      "title": "Create Quiz",
+      "description": "Asks the person to confirm in the app before it acts. Create a published quiz with its questions, answers and passing score, ready for a quiz form or a course. Sends nothing.",
+      "annotations": {
+        "title": "Create Quiz",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_recurring_generator",
+      "title": "Create Recurring Invoice Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create a recurring invoice generator: lines, repeat rule, billing options, applied or direct. Issues nothing.",
+      "annotations": {
+        "title": "Create Recurring Invoice Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_recurring_task",
       "title": "Create Recurring Task",
       "description": "Asks the person to confirm in the app before it acts. Raise a new task that repeats every so often (daily, weekly, monthly or yearly) with a new task's inputs.",
@@ -1129,6 +1393,18 @@
       "description": "Asks the person to confirm in the app before it acts. Add a draft Sales Room Generator with its pages, its On Generation delivery and who is told when a room is viewed.",
       "annotations": {
         "title": "Create Sales Room Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_schedule",
+      "title": "Create Schedule",
+      "description": "Asks the person to confirm in the app before it acts. Create a Schedule with its timed steps, with nobody added to it, so nothing runs until someone is.",
+      "annotations": {
+        "title": "Create Schedule",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -1157,6 +1433,30 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_subscription_plan",
+      "title": "Create Subscription Plan",
+      "description": "Asks the person to confirm in the app before it acts. Create a subscription plan: a price billed every N days, weeks, months or years, with an optional trial. Charges nobody.",
+      "annotations": {
+        "title": "Create Subscription Plan",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_tag",
+      "title": "Create Tag",
+      "description": "Asks the person to confirm in the app before it acts. Create one tag for contacts, projects or LMS courses. Puts it on nothing; an existing one is answered as it is.",
+      "annotations": {
+        "title": "Create Tag",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -3994,7 +4294,7 @@
     {
       "name": "save_report",
       "title": "Create Report",
-      "description": "Asks the person to confirm in the app before it acts. Save a Sales Pipeline or Sales by Target report with its choices to My Reports, shared with roles, colleagues or teams.",
+      "description": "Asks the person to confirm in the app before it acts. Save any Reports screen report, with its icon and choices, to My Reports, shared with roles, colleagues or teams.",
       "annotations": {
         "title": "Create Report",
         "readOnlyHint": false,
@@ -4205,6 +4505,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "set_start_page",
+      "title": "Set Start Page",
+      "description": "Asks the person to confirm in the app before it acts. Make a portal page the start page of contacts, staff, Circles or Teams; replace makes them the only ones starting there.",
+      "annotations": {
+        "title": "Set Start Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
