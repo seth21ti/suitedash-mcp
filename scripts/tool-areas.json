@@ -4,6 +4,7 @@
   "names": {
     "request_client_approval": "Talk",
     "apply_auto_template": "CRM",
+    "read_auto_template": "Checklists and flows",
     "read_automations": "Checklists and flows",
     "link_text_number_to_contact": "Messaging",
     "remove_branding_template": "Branding",
