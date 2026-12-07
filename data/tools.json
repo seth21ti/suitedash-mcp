@@ -644,6 +644,18 @@
       }
     },
     {
+      "name": "claim_web_address",
+      "title": "Claim Web Address",
+      "description": "Asks the person to confirm in the app before it acts. Claim the account's own web address on the platform's domain, where its login page lives; it can be changed later.",
+      "annotations": {
+        "title": "Claim Web Address",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "close_deal",
       "title": "Close Deal",
       "description": "Asks the person to confirm in the app before it acts. Close a deal as won or lost, marking the sale won or the opportunity lost.",

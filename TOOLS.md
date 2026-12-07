@@ -6,7 +6,7 @@ Last updated: 2026-12-07 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 440 tools: 121 read and 325 that change data.
+More than 440 tools: 121 read and 326 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -38,7 +38,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Talk](#talk) (26)
 - [Community](#community) (1)
 - [Watches](#watches) (2)
-- [Account settings](#account-settings) (4)
+- [Account settings](#account-settings) (5)
 
 ## CRM
 
@@ -616,6 +616,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 
 | Name | Title | What it does | Kind |
 |---|---|---|---|
+| `claim_web_address` | Claim Web Address | Claim the account's own web address on the platform's domain, where its login page lives; it can be changed later. | Changes data, asks first |
 | `create_category` | Create Category | Add a category of one kind: deal, company, event, expense, task status, project status and the rest. | Changes data, asks first |
 | `create_tag` | Create Tag | Create one tag for contacts, projects or LMS courses. Puts it on nothing; an existing one is answered as it is. | Changes data, asks first |
 | `create_webhook_endpoint` | Create Webhook Endpoint | Add an outside web address the account posts its billing and project events to. Saving it sends nothing. | Changes data, asks first |
