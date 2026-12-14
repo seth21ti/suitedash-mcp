@@ -37,7 +37,7 @@
     "create_tag": "Account settings"
   },
   "areas": [
-    { "area": "Reports", "patterns": ["^run_.*_report$"] },
+    { "area": "Reports", "patterns": ["^run_.*_report$", "saved_report", "^(export|schedule)_report$"] },
     { "area": "Support", "patterns": ["ticket", "held_mail"] },
     { "area": "Documents and signatures", "patterns": ["document", "signing_identit", "template_signers"] },
     { "area": "Marketing", "patterns": ["audience", "campaign", "email_cannon", "drip", "found_business", "email_template"] },
@@ -53,7 +53,7 @@
     { "area": "Projects and tasks", "patterns": ["work_request", "project", "task"] },
     { "area": "Time tracking", "patterns": ["timer", "time_entry", "timesheet", "^log_time$"] },
     { "area": "Expenses", "patterns": ["expense"] },
-    { "area": "Invoicing and payments", "patterns": ["invoice", "estimate", "proposal", "payment", "subscription", "balance", "_item$", "_addon$", "_package$", "sales_room"] },
+    { "area": "Invoicing and payments", "patterns": ["invoice", "estimate", "proposal", "payment", "subscription", "balance", "_item$", "_addon$", "_package$", "sales_room", "recurring_generator", "card_on_file"] },
     { "area": "CRM", "patterns": ["contact", "company", "circle", "note", "follow_up", "portal_invite", "held_access", "role_change"] },
     { "area": "Staff and teams", "patterns": ["staff", "colleague", "team"] },
     { "area": "Messaging", "patterns": ["text_number", "message", "sms", "^send_text$", "text_thread", "text_consent"] },
