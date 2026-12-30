@@ -2,11 +2,11 @@
 
 This list is generated from the live SuiteDash MCP server's tool definitions. Nobody edits it by hand.
 
-Last updated: 2026-12-29 (UTC).
+Last updated: 2026-12-30 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 590 tools: 163 read and 430 that change data.
+More than 600 tools: 168 read and 439 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -34,6 +34,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Messaging](#messaging) (6)
 - [Branding](#branding) (1)
 - [Portal pages and dashboards](#portal-pages-and-dashboards) (21)
+- [Websites](#websites) (14)
 - [Knowledge base](#knowledge-base) (20)
 - [Custom fields](#custom-fields) (2)
 - [Reputation](#reputation) (17)
@@ -669,6 +670,25 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `update_dashboard` | Update Dashboard | Change a dashboard: its content blocks, look, title and who it is for. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
 | `update_menu_item` | Update Menu Item | Change a menu item's label, icon, new-tab switch, link, click automation or who sees it (only the fields you name). A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
 | `update_portal_page` | Update Portal Page | Change a portal page: its content blocks, who sees it, its menu groups, titles and display. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
+
+## Websites
+
+| Name | Title | What it does | Kind |
+|---|---|---|---|
+| `add_website_page` | Add Website Page | Add a page or a Knowledge Base to a Website at an address. The first page that can be the home page becomes it. | Changes data |
+| `add_website_redirections` | Add Website Redirections | Add up to 100 Redirections to a Website, each leading to a page, a Knowledge Base home, a category or an article. | Changes data |
+| `change_website_menu` | Update Website Menu | Change one Website's header menu: add, rename, re-point, move or remove items, or how the header shows it. Items not named stay as they are. The portal's own main menu is a different menu. | Changes data |
+| `delete_website_redirections` | Delete Website Redirections | Delete up to 100 Redirections of a Website; visitors following a removed old address reach the not-found page. | Changes data |
+| `find_redirection_destinations` | Find Redirection Destinations | Find where old addresses can lead on a Website, or match up to 100 of them to its pages and articles at once. | Read |
+| `find_website_page_options` | Find Website Page Options | List the page choices available to put on a Website: landing pages, dashboards and Knowledge Bases, with addresses. | Read |
+| `find_website_redirections` | Find Website Redirections | Find, list or sort a Website's Redirections: old address, destination, visits, and which need a new destination. | Read |
+| `find_websites` | Find Websites | Find or list the Websites by name, domain or page title, or open one by id with its pages and Main Website. | Read |
+| `read_website_menu` | Read Website Menu | Read one Website's header menu, its items and settings. The portal's own main menu is a different menu. | Read |
+| `remove_website_page` | Remove Website Page | Take a page or a Knowledge Base off a Website, with the menu items that open it. The page itself stays in the account. | Changes data |
+| `set_main_website` | Set Main Website | Make a Website the Main Website of a Knowledge Base on it. Visitors opening its articles elsewhere are sent there. | Changes data |
+| `set_website_home_page` | Set Website Home Page | Make a page on a Website its home page, the one that opens first: a landing page, or a dashboard on a private Website. | Changes data |
+| `update_website_page` | Update Website Page | Change a page on a Website: its address, search title and description, share image, or hide it from search engines. | Changes data |
+| `update_website_redirection` | Update Website Redirection | Change a Redirection: its old address, the page, Knowledge Base home, category or article it leads to, or both. | Changes data |
 
 ## Knowledge base
 
