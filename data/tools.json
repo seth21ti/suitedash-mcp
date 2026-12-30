@@ -272,6 +272,30 @@
       }
     },
     {
+      "name": "add_website_page",
+      "title": "Add Website Page",
+      "description": "Add a page or a Knowledge Base to a Website at an address. The first page that can be the home page becomes it.",
+      "annotations": {
+        "title": "Add Website Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "add_website_redirections",
+      "title": "Add Website Redirections",
+      "description": "Add up to 100 Redirections to a Website, each leading to a page, a Knowledge Base home, a category or an article.",
+      "annotations": {
+        "title": "Add Website Redirections",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "adjust_client_balance",
       "title": "Adjust Client Balance",
       "description": "Add, subtract or set a client's prepaid credit, hours or sessions by balance ID.",
@@ -761,6 +785,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "change_website_menu",
+      "title": "Update Website Menu",
+      "description": "Change one Website's header menu: add, rename, re-point, move or remove items, or how the header shows it. Items not named stay as they are. The portal's own main menu is a different menu.",
+      "annotations": {
+        "title": "Update Website Menu",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     },
     {
@@ -2492,6 +2528,18 @@
       }
     },
     {
+      "name": "delete_website_redirections",
+      "title": "Delete Website Redirections",
+      "description": "Delete up to 100 Redirections of a Website; visitors following a removed old address reach the not-found page.",
+      "annotations": {
+        "title": "Delete Website Redirections",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "delete_work_request",
       "title": "Delete Work Request",
       "description": "Delete a client's work request to the Trash, as its Delete does; its attachments go for good.",
@@ -3296,6 +3344,18 @@
       }
     },
     {
+      "name": "find_redirection_destinations",
+      "title": "Find Redirection Destinations",
+      "description": "Find where old addresses can lead on a Website, or match up to 100 of them to its pages and articles at once.",
+      "annotations": {
+        "title": "Find Redirection Destinations",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_review_answers",
       "title": "Find Review Answers",
       "description": "List clients' review answers, newest first so this week's lead, by words, view or how recent, as Responses shows them.",
@@ -3442,7 +3502,7 @@
     {
       "name": "find_text_thread",
       "title": "Find Text Conversations",
-      "description": "Find or list text conversations by a contact's name or number, or only unread ones, as the text inbox lists them.",
+      "description": "Find or list text conversations by a contact's name or number, or only unread or snoozed ones, as the text inbox does.",
       "annotations": {
         "title": "Find Text Conversations",
         "readOnlyHint": true,
@@ -3454,7 +3514,7 @@
     {
       "name": "find_ticket",
       "title": "Find Support Tickets",
-      "description": "Find or list support conversations by words, number, status, priority, tags, labels or who holds them.",
+      "description": "Find or list support tickets, snoozed ones too, by words, number, status, priority, tags, labels or who holds them.",
       "annotations": {
         "title": "Find Support Tickets",
         "readOnlyHint": true,
@@ -3469,6 +3529,42 @@
       "description": "Find time-tracking timers by title, client, project, task, status, billing or owner, or oldest or newest first.",
       "annotations": {
         "title": "Find Timers",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_website_page_options",
+      "title": "Find Website Page Options",
+      "description": "List the page choices available to put on a Website: landing pages, dashboards and Knowledge Bases, with addresses.",
+      "annotations": {
+        "title": "Find Website Page Options",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_website_redirections",
+      "title": "Find Website Redirections",
+      "description": "Find, list or sort a Website's Redirections: old address, destination, visits, and which need a new destination.",
+      "annotations": {
+        "title": "Find Website Redirections",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_websites",
+      "title": "Find Websites",
+      "description": "Find or list the Websites by name, domain or page title, or open one by id with its pages and Main Website.",
+      "annotations": {
+        "title": "Find Websites",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -4712,6 +4808,18 @@
       }
     },
     {
+      "name": "read_website_menu",
+      "title": "Read Website Menu",
+      "description": "Read one Website's header menu, its items and settings. The portal's own main menu is a different menu.",
+      "annotations": {
+        "title": "Read Website Menu",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_work_request",
       "title": "Get Work Request Details",
       "description": "Read one client's work request: what was asked, its items, answers, messages, price and what it converted to.",
@@ -4993,6 +5101,18 @@
       "description": "Stop a recurring task: it no longer repeats or recurs, and the copies already made stay.",
       "annotations": {
         "title": "Remove Task Recurrence",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "remove_website_page",
+      "title": "Remove Website Page",
+      "description": "Take a page or a Knowledge Base off a Website, with the menu items that open it. The page itself stays in the account.",
+      "annotations": {
+        "title": "Remove Website Page",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -5936,6 +6056,18 @@
       }
     },
     {
+      "name": "set_main_website",
+      "title": "Set Main Website",
+      "description": "Make a Website the Main Website of a Knowledge Base on it. Visitors opening its articles elsewhere are sent there.",
+      "annotations": {
+        "title": "Set Main Website",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_project_status",
       "title": "Set Project Status",
       "description": "Retiring on 2027-03-08. Set a project's status to one of the account's own; Completed finishes it.",
@@ -6116,6 +6248,18 @@
       }
     },
     {
+      "name": "set_website_home_page",
+      "title": "Set Website Home Page",
+      "description": "Make a page on a Website its home page, the one that opens first: a landing page, or a dashboard on a private Website.",
+      "annotations": {
+        "title": "Set Website Home Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "settle_accounting_conflict",
       "title": "Complete Xero Conflict",
       "description": "Settle an invoice's Xero conflict: Link Them, Send with a Letter, Leave It, Unlink, or link its client to a contact.",
@@ -6141,10 +6285,10 @@
     },
     {
       "name": "snooze_talk_topic",
-      "title": "Set Client Talk Topic Snoozed",
-      "description": "Snooze a Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
+      "title": "Set Talk Topic Snoozed",
+      "description": "Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
       "annotations": {
-        "title": "Set Client Talk Topic Snoozed",
+        "title": "Set Talk Topic Snoozed",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -7040,6 +7184,30 @@
       }
     },
     {
+      "name": "update_website_page",
+      "title": "Update Website Page",
+      "description": "Change a page on a Website: its address, search title and description, share image, or hide it from search engines.",
+      "annotations": {
+        "title": "Update Website Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_website_redirection",
+      "title": "Update Website Redirection",
+      "description": "Change a Redirection: its old address, the page, Knowledge Base home, category or article it leads to, or both.",
+      "annotations": {
+        "title": "Update Website Redirection",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "update_work_request",
       "title": "Update Work Request",
       "description": "Change a work request's details, add or change its lines and Custom Fields while it is open or waiting for payment.",
@@ -7089,10 +7257,10 @@
     },
     {
       "name": "wake_talk_topic",
-      "title": "Reopen Snoozed Client Talk Topic",
-      "description": "Wake, or unsnooze, a snoozed Client Talk conversation now, back to Open in the whole team's lists; nobody is notified.",
+      "title": "Reopen Snoozed Talk Topic",
+      "description": "Wake, or unsnooze, a Team Talk or Client Talk topic now, back to Open in the whole team's lists; nobody is notified.",
       "annotations": {
-        "title": "Reopen Snoozed Client Talk Topic",
+        "title": "Reopen Snoozed Talk Topic",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
