@@ -3502,7 +3502,7 @@
     {
       "name": "find_text_thread",
       "title": "Find Text Conversations",
-      "description": "Find or list text conversations by a contact's name or number, or only unread ones, as the text inbox lists them.",
+      "description": "Find or list text conversations by a contact's name or number, or only unread or snoozed ones, as the text inbox does.",
       "annotations": {
         "title": "Find Text Conversations",
         "readOnlyHint": true,
@@ -3514,7 +3514,7 @@
     {
       "name": "find_ticket",
       "title": "Find Support Tickets",
-      "description": "Find or list support conversations by words, number, status, priority, tags, labels or who holds them.",
+      "description": "Find or list support tickets, snoozed ones too, by words, number, status, priority, tags, labels or who holds them.",
       "annotations": {
         "title": "Find Support Tickets",
         "readOnlyHint": true,
@@ -6285,10 +6285,10 @@
     },
     {
       "name": "snooze_talk_topic",
-      "title": "Set Client Talk Topic Snoozed",
-      "description": "Snooze a Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
+      "title": "Set Talk Topic Snoozed",
+      "description": "Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
       "annotations": {
-        "title": "Set Client Talk Topic Snoozed",
+        "title": "Set Talk Topic Snoozed",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -7257,10 +7257,10 @@
     },
     {
       "name": "wake_talk_topic",
-      "title": "Reopen Snoozed Client Talk Topic",
-      "description": "Wake, or unsnooze, a snoozed Client Talk conversation now, back to Open in the whole team's lists; nobody is notified.",
+      "title": "Reopen Snoozed Talk Topic",
+      "description": "Wake, or unsnooze, a Team Talk or Client Talk topic now, back to Open in the whole team's lists; nobody is notified.",
       "annotations": {
-        "title": "Reopen Snoozed Client Talk Topic",
+        "title": "Reopen Snoozed Talk Topic",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,

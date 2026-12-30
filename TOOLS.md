@@ -420,7 +420,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `complete_ticket_customer_change` | Complete Ticket Customer Change | Confirm a ready customer change: move the support conversation to the new client, who sees its messages and replies. | Changes data |
 | `delete_ticket` | Delete Support Ticket | Delete a support conversation and its files for good, such as spam; nothing restores it, unlike a status change. | Changes data |
 | `find_held_mail` | Find Held Mail | Find or list the mail Support holds as suspected spam, as the Held Mail review list shows it. | Read |
-| `find_ticket` | Find Support Tickets | Find or list support conversations by words, number, status, priority, tags, labels or who holds them. | Read |
+| `find_ticket` | Find Support Tickets | Find or list support tickets, snoozed ones too, by words, number, status, priority, tags, labels or who holds them. | Read |
 | `get_ticket_customer_change` | Get Ticket Customer Change | Read where a support conversation's customer change stands: being prepared or ready, and the new customer it names. | Read |
 | `open_ticket` | Create Support Ticket | Start a new support conversation (ticket) for a client; the client is emailed that a ticket was opened for them. | Changes data |
 | `read_ticket` | Get Support Ticket Details | Read one support conversation: who holds it, who it is for, and the whole thread of what was said, staff-only notes too. | Read |
@@ -632,7 +632,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 
 | Name | Title | What it does | Kind |
 |---|---|---|---|
-| `find_text_thread` | Find Text Conversations | Find or list text conversations by a contact's name or number, or only unread ones, as the text inbox lists them. | Read |
+| `find_text_thread` | Find Text Conversations | Find or list text conversations by a contact's name or number, or only unread or snoozed ones, as the text inbox does. | Read |
 | `link_text_number_to_contact` | Link Text Number to Contact | Link an unknown number's text conversations to a contact, as Link to Contact in the text inbox does. | Changes data |
 | `read_text_thread` | Get Text Conversation Details | Read one text message conversation, newest texts first, with texts waiting to send or refused and why. | Read |
 | `record_text_consent` | Record Text Consent | Record that a contact agreed to text messages or opted out of them, and how they said so. | Changes data |
@@ -769,13 +769,13 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `set_talk_decision_agreement` | Set Talk Decision Agreement | Make the person asking agree with a Team Talk decision, or stop agreeing; never anyone else, never its recorder. | Changes data |
 | `set_talk_topic_status` | Set Talk Topic Status | Retiring on 2027-03-08. Move one or several Talk topics of a named project to one of the room's statuses, as the bulk bar does; never Snoozed. | Changes data |
 | `set_talk_topic_type` | Set Talk Topic Type | Retiring on 2027-03-08. Give one Talk topic of a named project one of the room's types, as its header does. | Changes data |
-| `snooze_talk_topic` | Set Client Talk Topic Snoozed | Snooze a Client Talk topic for the whole team until a time the menu offers now; nobody is notified. | Changes data |
+| `snooze_talk_topic` | Set Talk Topic Snoozed | Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified. | Changes data |
 | `start_talk_topic` | Start Talk Topic | Open, or post, a new Team Talk or Client Talk topic, a conversation in a named project, with its name and first message. | Changes data |
 | `tag_talk_topics` | Tag Talk Topics | Retiring on 2027-03-08. Add or remove the room's own tags on one or several Talk topics of a named project; a tag is never created. | Changes data |
 | `unlink_topic_record` | Unlink Talk Topic Record | Unlink, or remove, a linked task, file or invoice from a Talk topic of a named project; the record stays. | Changes data |
 | `update_talk_topic` | Update Talk Topic | Change one Talk topic's title or type; only what you name changes. | Changes data |
 | `update_talk_topics` | Update Talk Topics | Change one or more Talk topics' status or tags, or pin or follow them for the person; only what you name changes. | Changes data |
-| `wake_talk_topic` | Reopen Snoozed Client Talk Topic | Wake, or unsnooze, a snoozed Client Talk conversation now, back to Open in the whole team's lists; nobody is notified. | Changes data |
+| `wake_talk_topic` | Reopen Snoozed Talk Topic | Wake, or unsnooze, a Team Talk or Client Talk topic now, back to Open in the whole team's lists; nobody is notified. | Changes data |
 
 ## Community
 
