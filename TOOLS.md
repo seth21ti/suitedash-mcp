@@ -6,7 +6,7 @@ Last updated: 2026-12-30 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 600 tools: 168 read and 439 that change data.
+More than 600 tools: 169 read and 440 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -41,7 +41,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Talk](#talk) (28)
 - [Community](#community) (1)
 - [Watches](#watches) (2)
-- [Account settings](#account-settings) (5)
+- [Account settings](#account-settings) (7)
 
 ## CRM
 
@@ -799,3 +799,5 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `create_tag` | Create Tag | Create one tag for contacts, projects or LMS courses. Puts it on nothing; an existing one is answered as it is. | Changes data |
 | `create_webhook_endpoint` | Create Webhook Endpoint | Add an outside web address the account posts its billing and project events to. Saving it sends nothing. | Changes data |
 | `create_webhook_payload_template` | Create Webhook Payload Template | Add a webhook payload template: the contact, company and custom fields an Automation's webhook step posts. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. | Changes data |
+| `read_live_support_sessions` | Read Live Support Sessions | Read when the next Live Support Session is, the upcoming ones and, for the Super Admin, the staff who share them. | Read |
+| `set_live_support_sessions_staff` | Set Live Support Sessions Staff | Choose the up to 2 staff members who share the Live Support Sessions with the Super Admin, replacing the current choice. | Changes data |

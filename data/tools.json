@@ -4520,6 +4520,18 @@
       }
     },
     {
+      "name": "read_live_support_sessions",
+      "title": "Read Live Support Sessions",
+      "description": "Read when the next Live Support Session is, the upcoming ones and, for the Super Admin, the staff who share them.",
+      "annotations": {
+        "title": "Read Live Support Sessions",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_note",
       "title": "Get Note Details",
       "description": "Read one note (message, author, the record it is on) as the person asking would see it on its notes tab.",
@@ -6049,6 +6061,18 @@
       "description": "Stop late fees on an open or partially paid invoice (exempt true), or resume them (exempt false).",
       "annotations": {
         "title": "Set Invoice Late Fee Exemption",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "set_live_support_sessions_staff",
+      "title": "Set Live Support Sessions Staff",
+      "description": "Choose the up to 2 staff members who share the Live Support Sessions with the Super Admin, replacing the current choice.",
+      "annotations": {
+        "title": "Set Live Support Sessions Staff",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
