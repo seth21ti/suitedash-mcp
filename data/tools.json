@@ -2770,7 +2770,7 @@
     {
       "name": "find_accounting_invoices",
       "title": "Find Invoices in Accounting",
-      "description": "List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or in digits the way this account writes dates; a month written in words is not read. One that cannot be read is refused rather than guessed.",
+      "description": "List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed.",
       "annotations": {
         "title": "Find Invoices in Accounting",
         "readOnlyHint": true,
