@@ -2770,7 +2770,7 @@
     {
       "name": "find_accounting_invoices",
       "title": "Find Invoices in Accounting",
-      "description": "List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or in digits the way this account writes dates; a month written in words is not read. One that cannot be read is refused rather than guessed.",
+      "description": "List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed.",
       "annotations": {
         "title": "Find Invoices in Accounting",
         "readOnlyHint": true,
@@ -4520,6 +4520,18 @@
       }
     },
     {
+      "name": "read_live_support_sessions",
+      "title": "Read Live Support Sessions",
+      "description": "Read when the next Live Support Session is, the upcoming ones and, for the Super Admin, the staff who share them.",
+      "annotations": {
+        "title": "Read Live Support Sessions",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_note",
       "title": "Get Note Details",
       "description": "Read one note (message, author, the record it is on) as the person asking would see it on its notes tab.",
@@ -6049,6 +6061,18 @@
       "description": "Stop late fees on an open or partially paid invoice (exempt true), or resume them (exempt false).",
       "annotations": {
         "title": "Set Invoice Late Fee Exemption",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "set_live_support_sessions_staff",
+      "title": "Set Live Support Sessions Staff",
+      "description": "Choose the up to 2 staff members who share the Live Support Sessions with the Super Admin, replacing the current choice.",
+      "annotations": {
+        "title": "Set Live Support Sessions Staff",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,

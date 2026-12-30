@@ -6,7 +6,7 @@ Last updated: 2026-12-30 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 600 tools: 168 read and 439 that change data.
+More than 600 tools: 169 read and 440 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -41,7 +41,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Talk](#talk) (28)
 - [Community](#community) (1)
 - [Watches](#watches) (2)
-- [Account settings](#account-settings) (5)
+- [Account settings](#account-settings) (7)
 
 ## CRM
 
@@ -351,7 +351,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `change_accounting_sync_settings` | Update Xero Sync Settings | Change Xero Connection or Sync Settings: drafts or approved, direction, dates, prefix, what syncs, accounts, tax rates. | Changes data |
 | `connect_accounting` | Get Xero Connect Link | Connect Xero: the person's own link to finish it in their browser, or the organization it is already connected to. | Read |
 | `disconnect_accounting` | Remove Xero Connection | Disconnect Xero as its card does: sending stops, nothing is deleted, and every link to Xero is kept. | Changes data |
-| `find_accounting_invoices` | Find Invoices in Accounting | List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or in digits the way this account writes dates; a month written in words is not read. One that cannot be read is refused rather than guessed. | Read |
+| `find_accounting_invoices` | Find Invoices in Accounting | List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed. | Read |
 | `give_accounting_next_number` | Set Next Invoice Number | Give It the Next Number on an invoice in Xero Sync Errors: renumber it, email nobody, send it to Xero again. | Changes data |
 | `read_accounting_report` | Read Accounting Report | Xero's own profit and loss for a range, balance sheet at a day, or bank transactions in a range; never payroll. | Read |
 | `remove_from_accounting` | Remove Record from Xero | Remove an invoice, estimate, contact or company from Xero the way Xero allows, keeping this account's own record. | Changes data |
@@ -799,3 +799,5 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `create_tag` | Create Tag | Create one tag for contacts, projects or LMS courses. Puts it on nothing; an existing one is answered as it is. | Changes data |
 | `create_webhook_endpoint` | Create Webhook Endpoint | Add an outside web address the account posts its billing and project events to. Saving it sends nothing. | Changes data |
 | `create_webhook_payload_template` | Create Webhook Payload Template | Add a webhook payload template: the contact, company and custom fields an Automation's webhook step posts. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. | Changes data |
+| `read_live_support_sessions` | Read Live Support Sessions | Read when the next Live Support Session is, the upcoming ones and, for the Super Admin, the staff who share them. | Read |
+| `set_live_support_sessions_staff` | Set Live Support Sessions Staff | Choose the up to 2 staff members who share the Live Support Sessions with the Super Admin, replacing the current choice. | Changes data |
