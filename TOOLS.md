@@ -6,7 +6,7 @@ Last updated: 2026-12-30 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 600 tools: 169 read and 440 that change data.
+More than 610 tools: 170 read and 441 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -17,7 +17,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Projects and tasks](#projects-and-tasks) (54)
 - [Time tracking](#time-tracking) (22)
 - [Invoicing and payments](#invoicing-and-payments) (110)
-- [Accounting](#accounting) (14)
+- [Accounting](#accounting) (16)
 - [Expenses](#expenses) (13)
 - [Documents and signatures](#documents-and-signatures) (26)
 - [Support](#support) (19)
@@ -349,11 +349,13 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `accounting_status` | Read Accounting Connection | Is Xero connected, how to connect, organization, direction, last sync, errors; is a month or bulk send running, how far. | Read |
 | `accounting_sync_failure` | Read Sync Error | Why an invoice did not reach Xero: the recorded reason, where to correct it, and what it is held until. | Read |
 | `change_accounting_sync_settings` | Update Xero Sync Settings | Change Xero Connection or Sync Settings: drafts or approved, direction, dates, prefix, what syncs, accounts, tax rates. | Changes data |
+| `change_client_accounting_link` | Link Record to Xero Contact | Link a contact or company record to its Xero contact, change or remove that link, or take over a merged record's link. | Changes data |
 | `connect_accounting` | Get Xero Connect Link | Connect Xero: the person's own link to finish it in their browser, or the organization it is already connected to. | Read |
 | `disconnect_accounting` | Remove Xero Connection | Disconnect Xero as its card does: sending stops, nothing is deleted, and every link to Xero is kept. | Changes data |
 | `find_accounting_invoices` | Find Invoices in Accounting | List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed. | Read |
 | `give_accounting_next_number` | Set Next Invoice Number | Give It the Next Number on an invoice in Xero Sync Errors: renumber it, email nobody, send it to Xero again. | Changes data |
 | `read_accounting_report` | Read Accounting Report | Xero's own profit and loss for a range, balance sheet at a day, or bank transactions in a range; never payroll. | Read |
+| `read_client_accounting_contact` | Read Xero Contact Link | Read which Xero contact a customer's contact or company record is tied to, and search Xero's active contacts. | Read |
 | `remove_from_accounting` | Remove Record from Xero | Remove an invoice, estimate, contact or company from Xero the way Xero allows, keeping this account's own record. | Changes data |
 | `retry_all_accounting_errors` | Retry All Sync Errors | Send every record listed in Xero Sync Errors to Xero again at once, as Retry All does; conflicts stay listed. | Changes data |
 | `send_again_to_accounting` | Retry Sync Error | Send an invoice, contact or company listed in Xero Sync Errors to Xero again, as its Retry does. | Changes data |

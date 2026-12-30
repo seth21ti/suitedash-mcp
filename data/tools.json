@@ -740,6 +740,18 @@
       }
     },
     {
+      "name": "change_client_accounting_link",
+      "title": "Link Record to Xero Contact",
+      "description": "Link a contact or company record to its Xero contact, change or remove that link, or take over a merged record's link.",
+      "annotations": {
+        "title": "Link Record to Xero Contact",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "change_deal_automations",
       "title": "Update Deal Automations",
       "description": "Add, change, switch off or on, remove or reorder the automation steps of a deal stage, a deal or a deal generator. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images. Every automation step it can add or change is listed under operations, in action, and each step's fields in settings.",
@@ -4213,6 +4225,18 @@
       "description": "Read one Circle: its description, color, whether it is on, and the clients and prospects in it. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Get Circle Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_client_accounting_contact",
+      "title": "Read Xero Contact Link",
+      "description": "Read which Xero contact a customer's contact or company record is tied to, and search Xero's active contacts.",
+      "annotations": {
+        "title": "Read Xero Contact Link",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
