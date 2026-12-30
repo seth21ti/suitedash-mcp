@@ -2,11 +2,11 @@
 
 This list is generated from the live SuiteDash MCP server's tool definitions. Nobody edits it by hand.
 
-Last updated: 2026-12-29 (UTC).
+Last updated: 2026-12-30 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 590 tools: 163 read and 430 that change data.
+More than 600 tools: 168 read and 439 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -34,6 +34,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Messaging](#messaging) (6)
 - [Branding](#branding) (1)
 - [Portal pages and dashboards](#portal-pages-and-dashboards) (21)
+- [Websites](#websites) (14)
 - [Knowledge base](#knowledge-base) (20)
 - [Custom fields](#custom-fields) (2)
 - [Reputation](#reputation) (17)
@@ -278,7 +279,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `find_estimate` | Find Estimates | Find or list estimates by title, number, client, status, valid-until date, total or viewed date, oldest or newest first. | Read |
 | `find_estimate_generator` | Find On-Demand Estimate Generators | Find or list On-Demand Estimate Generators by title, each with its grand total. | Read |
 | `find_invoice` | Find Invoices | Find or list visible invoices by title, number, client, status or schedule, oldest or newest first. Results include IDs. | Read |
-| `find_invoice_generators` | Find On-Demand Invoice Generators | Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings. | Read |
+| `find_invoice_generators` | Find On-Demand Invoice Generators | Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
 | `find_item` | Find Items | Find or list items, or expense items with kind expense, by name, oldest or newest first, as their lists offer them. | Read |
 | `find_payment` | Find Payments | Find or list payments received on invoices and subscriptions by payer, method, day, transaction id or when recorded. | Read |
 | `find_payment_types` | Find Payment Types | Find or list the payment types an invoice payment can be recorded under, by words in their name. | Read |
@@ -295,15 +296,15 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `mark_estimate_unseen` | Set Estimate as Unseen | Mark one or more estimates unseen at any status, so each reads as not yet viewed by its client; emails no one. | Changes data |
 | `reactivate_sales_room` | Activate Revoked Sales Room | Reactivate a revoked Sales Room so the prospect's same link works again. | Changes data |
 | `read_client_balance` | Get Client Balances | See what a client holds on account and its history: credit, prepaid hours, sessions left. Give the client's name or id. | Read |
-| `read_estimate` | Get Estimate Details | Read one estimate: lines, totals, paid, balance due, notes and Custom Fields, when the person's estimate list shows it. | Read |
-| `read_estimate_generator` | Read On-Demand Estimate Generator | Read an On-Demand Estimate Generator by id with its lines, totals and billing settings. | Read |
-| `read_invoice` | Get Invoice Details | Read an invoice the person's invoice list shows: lines, totals, paid, balance due, notes, Custom Fields and payment log. | Read |
-| `read_item` | Get Item Details | Read one catalog item, or with kind expense one expense item (rate, quantity, discount, tax), as its screen shows it. | Read |
+| `read_estimate` | Get Estimate Details | Read one estimate: lines, totals, paid, balance due, notes and Custom Fields, when the person's estimate list shows it. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_estimate_generator` | Read On-Demand Estimate Generator | Read an On-Demand Estimate Generator by id with its lines, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_invoice` | Get Invoice Details | Read an invoice the person's invoice list shows: lines, totals, paid, balance due, notes, Custom Fields and payment log. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_item` | Get Item Details | Read one catalog item, or with kind expense one expense item (rate, quantity, discount, tax), as its screen shows it. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings. | Read |
 | `read_payment` | Get Payment Details | Read one payment: its amount, method, day, status, payer, the invoice it paid and its transaction id. | Read |
 | `read_proposal` | Get Proposal Details | Read one proposal (status, value, valid until, recipients, pages, reminders) when the person sees it on the list. | Read |
 | `read_proposal_content` | Get Content Library Page Details | Read one Content Library page of the proposals: its title, description and whole content. | Read |
 | `read_proposal_template` | Get Proposal Template | Read one proposal template: its title, status, dates and its pages, each with its id, title and content. | Read |
-| `read_recurring_generator` | Get Recurring Invoice Generator | Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay. | Read |
+| `read_recurring_generator` | Get Recurring Invoice Generator | Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
 | `read_sales_room` | Get Sales Room Details | Read one Sales Room: its prospect, design, active or revoked status, private link, when they last opened it. | Read |
 | `read_subscription` | Get Subscription Details | Read one client's subscription: what it bills, how often, next bill date, status, tax, discount and its payment log. | Read |
 | `read_subscription_log` | Read Subscription Payment Log | Retiring on 2027-03-08. Read why a subscription's payment failed: its payment attempts and the payment error its log window shows. | Read |
@@ -419,7 +420,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `complete_ticket_customer_change` | Complete Ticket Customer Change | Confirm a ready customer change: move the support conversation to the new client, who sees its messages and replies. | Changes data |
 | `delete_ticket` | Delete Support Ticket | Delete a support conversation and its files for good, such as spam; nothing restores it, unlike a status change. | Changes data |
 | `find_held_mail` | Find Held Mail | Find or list the mail Support holds as suspected spam, as the Held Mail review list shows it. | Read |
-| `find_ticket` | Find Support Tickets | Find or list support conversations by words, number, status, priority, tags, labels or who holds them. | Read |
+| `find_ticket` | Find Support Tickets | Find or list support tickets, snoozed ones too, by words, number, status, priority, tags, labels or who holds them. | Read |
 | `get_ticket_customer_change` | Get Ticket Customer Change | Read where a support conversation's customer change stands: being prepared or ready, and the new customer it names. | Read |
 | `open_ticket` | Create Support Ticket | Start a new support conversation (ticket) for a client; the client is emailed that a ticket was opened for them. | Changes data |
 | `read_ticket` | Get Support Ticket Details | Read one support conversation: who holds it, who it is for, and the whole thread of what was said, staff-only notes too. | Read |
@@ -631,7 +632,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 
 | Name | Title | What it does | Kind |
 |---|---|---|---|
-| `find_text_thread` | Find Text Conversations | Find or list text conversations by a contact's name or number, or only unread ones, as the text inbox lists them. | Read |
+| `find_text_thread` | Find Text Conversations | Find or list text conversations by a contact's name or number, or only unread or snoozed ones, as the text inbox does. | Read |
 | `link_text_number_to_contact` | Link Text Number to Contact | Link an unknown number's text conversations to a contact, as Link to Contact in the text inbox does. | Changes data |
 | `read_text_thread` | Get Text Conversation Details | Read one text message conversation, newest texts first, with texts waiting to send or refused and why. | Read |
 | `record_text_consent` | Record Text Consent | Record that a contact agreed to text messages or opted out of them, and how they said so. | Changes data |
@@ -669,6 +670,25 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `update_dashboard` | Update Dashboard | Change a dashboard: its content blocks, look, title and who it is for. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
 | `update_menu_item` | Update Menu Item | Change a menu item's label, icon, new-tab switch, link, click automation or who sees it (only the fields you name). A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
 | `update_portal_page` | Update Portal Page | Change a portal page: its content blocks, who sees it, its menu groups, titles and display. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
+
+## Websites
+
+| Name | Title | What it does | Kind |
+|---|---|---|---|
+| `add_website_page` | Add Website Page | Add a page or a Knowledge Base to a Website at an address. The first page that can be the home page becomes it. | Changes data |
+| `add_website_redirections` | Add Website Redirections | Add up to 100 Redirections to a Website, each leading to a page, a Knowledge Base home, a category or an article. | Changes data |
+| `change_website_menu` | Update Website Menu | Change one Website's header menu: add, rename, re-point, move or remove items, or how the header shows it. Items not named stay as they are. The portal's own main menu is a different menu. | Changes data |
+| `delete_website_redirections` | Delete Website Redirections | Delete up to 100 Redirections of a Website; visitors following a removed old address reach the not-found page. | Changes data |
+| `find_redirection_destinations` | Find Redirection Destinations | Find where old addresses can lead on a Website, or match up to 100 of them to its pages and articles at once. | Read |
+| `find_website_page_options` | Find Website Page Options | List the page choices available to put on a Website: landing pages, dashboards and Knowledge Bases, with addresses. | Read |
+| `find_website_redirections` | Find Website Redirections | Find, list or sort a Website's Redirections: old address, destination, visits, and which need a new destination. | Read |
+| `find_websites` | Find Websites | Find or list the Websites by name, domain or page title, or open one by id with its pages and Main Website. | Read |
+| `read_website_menu` | Read Website Menu | Read one Website's header menu, its items and settings. The portal's own main menu is a different menu. | Read |
+| `remove_website_page` | Remove Website Page | Take a page or a Knowledge Base off a Website, with the menu items that open it. The page itself stays in the account. | Changes data |
+| `set_main_website` | Set Main Website | Make a Website the Main Website of a Knowledge Base on it. Visitors opening its articles elsewhere are sent there. | Changes data |
+| `set_website_home_page` | Set Website Home Page | Make a page on a Website its home page, the one that opens first: a landing page, or a dashboard on a private Website. | Changes data |
+| `update_website_page` | Update Website Page | Change a page on a Website: its address, search title and description, share image, or hide it from search engines. | Changes data |
+| `update_website_redirection` | Update Website Redirection | Change a Redirection: its old address, the page, Knowledge Base home, category or article it leads to, or both. | Changes data |
 
 ## Knowledge base
 
@@ -749,13 +769,13 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `set_talk_decision_agreement` | Set Talk Decision Agreement | Make the person asking agree with a Team Talk decision, or stop agreeing; never anyone else, never its recorder. | Changes data |
 | `set_talk_topic_status` | Set Talk Topic Status | Retiring on 2027-03-08. Move one or several Talk topics of a named project to one of the room's statuses, as the bulk bar does; never Snoozed. | Changes data |
 | `set_talk_topic_type` | Set Talk Topic Type | Retiring on 2027-03-08. Give one Talk topic of a named project one of the room's types, as its header does. | Changes data |
-| `snooze_talk_topic` | Set Client Talk Topic Snoozed | Snooze a Client Talk topic for the whole team until a time the menu offers now; nobody is notified. | Changes data |
+| `snooze_talk_topic` | Set Talk Topic Snoozed | Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified. | Changes data |
 | `start_talk_topic` | Start Talk Topic | Open, or post, a new Team Talk or Client Talk topic, a conversation in a named project, with its name and first message. | Changes data |
 | `tag_talk_topics` | Tag Talk Topics | Retiring on 2027-03-08. Add or remove the room's own tags on one or several Talk topics of a named project; a tag is never created. | Changes data |
 | `unlink_topic_record` | Unlink Talk Topic Record | Unlink, or remove, a linked task, file or invoice from a Talk topic of a named project; the record stays. | Changes data |
 | `update_talk_topic` | Update Talk Topic | Change one Talk topic's title or type; only what you name changes. | Changes data |
 | `update_talk_topics` | Update Talk Topics | Change one or more Talk topics' status or tags, or pin or follow them for the person; only what you name changes. | Changes data |
-| `wake_talk_topic` | Reopen Snoozed Client Talk Topic | Wake, or unsnooze, a snoozed Client Talk conversation now, back to Open in the whole team's lists; nobody is notified. | Changes data |
+| `wake_talk_topic` | Reopen Snoozed Talk Topic | Wake, or unsnooze, a Team Talk or Client Talk topic now, back to Open in the whole team's lists; nobody is notified. | Changes data |
 
 ## Community
 
