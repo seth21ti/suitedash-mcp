@@ -3106,7 +3106,7 @@
     {
       "name": "find_invoice_generators",
       "title": "Find On-Demand Invoice Generators",
-      "description": "Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings.",
+      "description": "Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Find On-Demand Invoice Generators",
         "readOnlyHint": true,
@@ -4390,7 +4390,7 @@
     {
       "name": "read_estimate",
       "title": "Get Estimate Details",
-      "description": "Read one estimate: lines, totals, paid, balance due, notes and Custom Fields, when the person's estimate list shows it.",
+      "description": "Read one estimate: lines, totals, paid, balance due, notes and Custom Fields, when the person's estimate list shows it. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Estimate Details",
         "readOnlyHint": true,
@@ -4402,7 +4402,7 @@
     {
       "name": "read_estimate_generator",
       "title": "Read On-Demand Estimate Generator",
-      "description": "Read an On-Demand Estimate Generator by id with its lines, totals and billing settings.",
+      "description": "Read an On-Demand Estimate Generator by id with its lines, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Read On-Demand Estimate Generator",
         "readOnlyHint": true,
@@ -4462,7 +4462,7 @@
     {
       "name": "read_invoice",
       "title": "Get Invoice Details",
-      "description": "Read an invoice the person's invoice list shows: lines, totals, paid, balance due, notes, Custom Fields and payment log.",
+      "description": "Read an invoice the person's invoice list shows: lines, totals, paid, balance due, notes, Custom Fields and payment log. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Invoice Details",
         "readOnlyHint": true,
@@ -4474,7 +4474,7 @@
     {
       "name": "read_item",
       "title": "Get Item Details",
-      "description": "Read one catalog item, or with kind expense one expense item (rate, quantity, discount, tax), as its screen shows it.",
+      "description": "Read one catalog item, or with kind expense one expense item (rate, quantity, discount, tax), as its screen shows it. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
       "annotations": {
         "title": "Get Item Details",
         "readOnlyHint": true,
@@ -4642,7 +4642,7 @@
     {
       "name": "read_recurring_generator",
       "title": "Get Recurring Invoice Generator",
-      "description": "Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay.",
+      "description": "Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Recurring Invoice Generator",
         "readOnlyHint": true,
