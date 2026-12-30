@@ -3,6 +3,8 @@
   "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Accounting", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Courses", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Websites", "Knowledge base", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
   "names": {
     "claim_web_address": "Account settings",
+    "read_live_support_sessions": "Account settings",
+    "set_live_support_sessions_staff": "Account settings",
     "request_client_approval": "Talk",
     "apply_auto_template": "CRM",
     "merge_companies": "CRM",
